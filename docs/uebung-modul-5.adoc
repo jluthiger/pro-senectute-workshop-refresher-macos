@@ -1,0 +1,132 @@
+= Übung Modul 5: iCloud Drive optimal einsetzen
+:lang: de
+:icons: font
+:experimental:
+
+== Szenario
+
+In Modul 3 haben Sie wichtige Unterlagen für Ihren Treuhänder vorbereitet.
+Nun wollen Sie sicherstellen, dass diese Dokumente nicht verloren gehen – auch wenn der Mac einmal ausfällt.
+Sie speichern die Dateien in iCloud Drive, damit sie automatisch gesichert und von überall zugänglich sind.
+
+== Vorbereitung
+
+Sie benötigen:
+
+* Die ZIP-Datei `Unterlagen-Steuern-2025.zip` aus Modul 3
+* Einen Apple Account mit eingeschaltetem *iCloud Drive*
+
+== Aufgaben
+
+=== Aufgabe 1: iCloud Drive prüfen
+
+. Öffnen Sie Apple-Menü (Apfel oben links) → *«Systemeinstellungen»*.
+. Klicken Sie oben links auf Ihren *Namen* → *«iCloud»*.
+. Prüfen Sie, ob *iCloud Drive* eingeschaltet ist. Oben sehen Sie auch, wie viel Speicher belegt ist.
+. Öffnen Sie den Finder: In der Seitenleiste erscheint unter *«iCloud»* der Eintrag *iCloud Drive*.
+
+[TIP]
+====
+Symbole neben Dateien in iCloud Drive:
+
+* Kein Symbol = Datei ist auf dem Mac und in iCloud ✓
+* Wolke mit Pfeil nach unten = Datei liegt nur in iCloud, wird beim Öffnen geladen
+* Kleiner Kreis, der sich füllt = Datei wird gerade hoch- oder heruntergeladen
+====
+
+=== Aufgabe 2: Datei in iCloud Drive speichern
+
+. Klicken Sie im Finder links auf *iCloud Drive*.
+. Legen Sie einen neuen Ordner an (kbd:[Cmd+Shift+N]) und nennen Sie ihn `Treuhänder 2026`.
+. Öffnen Sie in einem zweiten Finder-Fenster (kbd:[Cmd+N]) den Ordner *Dokumente* → `Unterlagen-Treuhänder-2026`.
+. Ziehen Sie `Unterlagen-Steuern-2025.zip` mit gedrückter kbd:[Option]-Taste in den Ordner `Treuhänder 2026` (so wird die Datei kopiert und nicht verschoben).
+. Warten Sie, bis der Fortschrittskreis neben der Datei verschwunden ist.
+
+=== Aufgabe 3: Datei im Browser kontrollieren
+
+. Öffnen Sie im Browser `https://www.icloud.com` und melden Sie sich mit Ihrem Apple Account an.
+. Klicken Sie auf *Drive* und öffnen Sie den Ordner *Treuhänder 2026*.
+. Prüfen Sie, ob `Unterlagen-Steuern-2025.zip` dort sichtbar ist.
+
+[TIP]
+====
+Wenn die Datei noch nicht erscheint: Warten Sie eine Minute und laden Sie die Seite neu (kbd:[Cmd+R]).
+====
+
+== Erfolgskontrolle
+
+Das haben Sie geschafft, wenn:
+
+* [ ] Der Ordner `Treuhänder 2026` in iCloud Drive existiert
+* [ ] Die Datei `Unterlagen-Steuern-2025.zip` darin liegt und fertig hochgeladen ist
+* [ ] Die Datei im Browser unter icloud.com sichtbar ist
+
+== Zusatzaufgabe für zu Hause: Dokumente teilen und gemeinsam bearbeiten
+
+[NOTE]
+====
+Diese Aufgabe ist *freiwillig* und nicht Teil des Kurses.
+Zeitbedarf: ca. 30 Minuten.
+Sie benötigen das Programm *Pages* (kostenlos im App Store).
+====
+
+=== Szenario
+
+Sie planen mit Ihrer Tochter einen Familienausflug.
+In Modul 1 haben Sie bereits die Datei `Packliste-Familie.docx` erhalten.
+Jetzt möchten Sie diese Packliste mit Ihrer Tochter teilen, damit sie ebenfalls Dinge ergänzen kann – und das ganz ohne E-Mail-Anhang.
+
+=== Kurz erklärt: Teilen statt Anhang
+
+Mit iCloud verschicken Sie keine Kopie, sondern einen *Link* auf Ihre Datei.
+Alle arbeiten am selben Dokument – in Pages auf dem Mac, iPhone, iPad oder sogar im Browser auf icloud.com, auch von einem Windows-PC aus.
+
+* *«Kann Änderungen vornehmen»* – andere können das Dokument bearbeiten.
+* *«Nur anzeigen»* – andere sehen das Dokument, können es aber nicht ändern.
+
+=== Schritt 1: Packliste als Pages-Dokument in iCloud speichern
+
+. Rechtsklick auf `Packliste-Familie.docx` (im Ordner `kurs-dateien-modul1` in Downloads) → *«Öffnen mit»* → *«Pages»*.
+. Wählen Sie *«Ablage»* → *«Sichern …»* (kbd:[Cmd+S]).
+. Name: `Packliste-Familie`, Ort: *iCloud Drive* → Ordner *Pages* → *«Sichern»*.
+. Schliessen Sie Pages (kbd:[Cmd+Q]).
+
+=== Schritt 2: Link zum gemeinsamen Bearbeiten erstellen
+
+. Öffnen Sie den Finder und klicken Sie links auf *iCloud Drive* → Ordner *Pages*.
+. Klicken Sie einmal auf `Packliste-Familie`, um die Datei auszuwählen.
+. Klicken Sie oben im Finder-Fenster auf das Symbol *«Teilen»* (Quadrat mit Pfeil nach oben).
+. Klicken Sie im Fenster ganz oben auf das Aufklappmenü (dort steht zuerst *«Kopie senden»*) und wählen Sie *«Einen Link teilen»*.
+. Prüfen Sie bei den Freigabeoptionen, dass alle mit dem Link *Änderungen vornehmen* dürfen.
+. Wählen Sie *«Link kopieren»*.
+
+[NOTE]
+====
+*«Kopie senden»* verschickt nur eine Kopie als Anhang – Änderungen der anderen sehen Sie dann nicht.
+Für das gemeinsame Bearbeiten brauchen Sie *«Einen Link teilen»*.
+====
+
+=== Schritt 3: Link per E-Mail versenden (Übungsmodus)
+
+. Erstellen Sie in Ihrem E-Mail-Programm eine neue E-Mail *an sich selbst*.
+. Fügen Sie den Link ein (kbd:[Cmd+V]) und schreiben Sie dazu: _«Hier ist die Packliste für unseren Ausflug – bitte ergänze deine Wünsche!»_
+. Senden Sie die E-Mail.
+
+=== Schritt 4: Im Browser bearbeiten
+
+. Öffnen Sie die E-Mail und klicken Sie auf den Link – das Dokument öffnet sich in Pages oder im Browser auf icloud.com.
+. Fügen Sie am Ende einen neuen Punkt hinzu (z. B. `Sonnenschutz LSF 50`).
+. Die Änderung wird automatisch gespeichert.
+. Öffnen Sie `Packliste-Familie` danach im Finder (iCloud Drive): Ihr neuer Eintrag ist sichtbar.
+
+[TIP]
+====
+Wenn icloud.com fragt, ob Sie sich anmelden möchten: Melden Sie sich mit Ihrem Apple Account an, damit Ihre Änderungen gespeichert werden.
+====
+
+=== Erfolgskontrolle Zusatzaufgabe
+
+* [ ] `Packliste-Familie` liegt als Pages-Dokument in iCloud Drive
+* [ ] Ein Link zur Zusammenarbeit wurde erstellt und per E-Mail versendet
+* [ ] Das Dokument wurde über den Link bearbeitet
+* [ ] Die Änderung ist auch im Finder sichtbar

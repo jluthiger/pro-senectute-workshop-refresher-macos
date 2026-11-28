@@ -1,0 +1,91 @@
+= Übung Modul 3: PDF- und ZIP-Dateien
+:lang: de
+:icons: font
+:experimental:
+
+== Szenario
+
+Ihr Treuhänder benötigt Unterlagen für Ihre Steuererklärung.
+Er hat Sie gebeten, einen kurzen Brief sowie zwei Belege (Krankenkasse und Strom) als eine einzige ZIP-Datei per E-Mail zu schicken.
+In dieser Übung erstellen Sie den Brief als PDF und packen alles in ein ZIP-Archiv.
+
+== Vorbereitung
+
+Laden Sie die Übungsdateien von der Kurswebseite herunter:
+
+link:beispieldateien/kurs-dateien-modul3.zip[kurs-dateien-modul3.zip herunterladen]
+
+== Aufgaben
+
+=== Aufgabe 1: ZIP-Datei entpacken
+
+. Öffnen Sie den Finder und klicken Sie links auf *Downloads*.
+. Doppelklick auf `kurs-dateien-modul3.zip`.
+. Daneben erscheint der Ordner `kurs-dateien-modul3` mit drei Dateien.
+
+=== Aufgabe 2: Brief öffnen und personalisieren
+
+. Doppelklick auf `Brief-an-Treuhänder.docx`. Der Brief öffnet sich in *Pages* oder *TextEdit*.
+. Ersetzen Sie `(Ihr Name)` durch Ihren eigenen Namen.
+
+[TIP]
+====
+Öffnet sich der Brief in einem Programm, das Sie nicht kennen? Rechtsklick auf die Datei → *«Öffnen mit»* → *«TextEdit»*.
+====
+
+=== Aufgabe 3: Brief als PDF sichern
+
+. Wählen Sie im Menü *«Ablage»* → *«Drucken …»* (oder kbd:[Cmd+P]).
+. Klicken Sie unten links auf das Aufklappmenü *«PDF»*.
+. Wählen Sie *«Als PDF sichern …»*.
+. Geben Sie als Namen `Brief-Treuhänder` ein und wählen Sie als Ort den Ordner `kurs-dateien-modul3` (bei den anderen Belegen).
+. Klicken Sie auf *«Sichern»*.
+
+[TIP]
+====
+In Pages geht es auch über *«Ablage»* → *«Exportieren»* → *«PDF …»*.
+Der Weg über *Drucken → PDF* funktioniert aber in *jedem* Programm.
+====
+
+=== Aufgabe 4: Ordner für Unterlagen anlegen
+
+. Erstellen Sie in *Dokumente* einen neuen Ordner (kbd:[Cmd+Shift+N]): `Unterlagen-Treuhänder-2026`.
+. Verschieben Sie folgende Dateien in diesen Ordner:
+** `Brief-Treuhänder.pdf`
+** `Beleg-Krankenkasse.pdf`
+** `Beleg-Strom.pdf`
+
+=== Aufgabe 5: Belege zu einem PDF zusammenführen
+
+. Öffnen Sie den Ordner `Unterlagen-Treuhänder-2026`.
+. Klicken Sie auf `Beleg-Krankenkasse.pdf`, halten Sie kbd:[Cmd] gedrückt und klicken Sie auf `Beleg-Strom.pdf`. Beide sind jetzt markiert.
+. Rechtsklick → *«Schnellaktionen»* → *«PDF erstellen»*.
+. Es entsteht eine neue PDF-Datei mit beiden Belegen. Benennen Sie sie um in `Belege-2025.pdf`.
+. Drücken Sie die kbd:[Leertaste] und blättern Sie: Die Datei hat zwei Seiten.
+
+[TIP]
+====
+Alternativ in *Vorschau*: Ein PDF öffnen, *«Darstellung»* → *«Miniaturen»*, dann das zweite PDF aus dem Finder in die Seitenleiste ziehen.
+====
+
+=== Aufgabe 6: ZIP-Datei erstellen
+
+. Markieren Sie im Ordner `Unterlagen-Treuhänder-2026` die drei ursprünglichen PDF-Dateien (`Brief-Treuhänder.pdf`, `Beleg-Krankenkasse.pdf`, `Beleg-Strom.pdf`) mit gedrückter kbd:[Cmd]-Taste.
+. Rechtsklick → *«3 Objekte komprimieren»*.
+. Es entsteht die Datei `Archiv.zip`. Benennen Sie sie um in `Unterlagen-Steuern-2025.zip`.
+
+=== Aufgabe 7: ZIP-Inhalt prüfen
+
+. Ziehen Sie `Unterlagen-Steuern-2025.zip` mit gedrückter kbd:[Option]-Taste auf den *Schreibtisch* (so wird sie kopiert).
+. Doppelklick auf die Kopie auf dem Schreibtisch: Ein Ordner `Unterlagen-Steuern-2025` entsteht.
+. Prüfen Sie, ob alle drei PDF-Dateien darin enthalten sind.
+. Löschen Sie die Kopie und den Ordner auf dem Schreibtisch wieder (in den Papierkorb ziehen oder kbd:[Cmd+Backspace]).
+
+== Erfolgskontrolle
+
+Das haben Sie geschafft, wenn:
+
+* [ ] Der Brief als `Brief-Treuhänder.pdf` gespeichert ist
+* [ ] Der Ordner `Unterlagen-Treuhänder-2026` die PDF-Dateien enthält
+* [ ] `Belege-2025.pdf` beide Belege auf zwei Seiten enthält
+* [ ] Die Datei `Unterlagen-Steuern-2025.zip` alle drei PDFs beinhaltet und bereit ist, per E-Mail verschickt zu werden

@@ -1,0 +1,164 @@
+= Übung Modul 6: Dateitypen und Fotos vom Smartphone
+:lang: de
+:icons: font
+:experimental:
+
+== Szenario
+
+Am Geburtstagsfest Ihres Enkels haben Sie mit dem Smartphone viele Fotos gemacht.
+Die schönsten Bilder möchten Sie auf dem Mac sicher aufbewahren, übersichtlich ablegen und eines davon in kleiner Grösse per E-Mail verschicken.
+Zuerst lernen Sie, woran der Mac erkennt, mit welchem Programm eine Datei geöffnet wird.
+
+== Vorbereitung
+
+Sie benötigen:
+
+* Ihr Smartphone mit einigen Fotos und das passende *USB-Kabel* – oder ein *iPhone* mit iCloud-Fotos bzw. AirDrop
+* Die Ordner aus Modul 1 (`Claras Ferien 2026`) und Modul 3 (`Unterlagen-Treuhänder-2026`)
+
+[TIP]
+====
+*Kein Smartphone zur Hand?* Verwenden Sie die Fotos aus dem Ordner `Claras Ferien 2026` (Modul 1) und überspringen Sie Aufgabe 4.
+====
+
+== Aufgaben
+
+=== Aufgabe 1: Dateiendungen sichtbar machen
+
+. Klicken Sie auf den Schreibtisch oder ein Finder-Fenster, damit oben in der Menüleiste *«Finder»* steht.
+. Öffnen Sie *«Finder»* → *«Einstellungen …»* (kbd:[Cmd+,]) → Register *«Erweitert»*.
+. Setzen Sie das Häkchen bei *«Alle Dateinamensuffixe einblenden»* und schliessen Sie das Fenster.
+. Öffnen Sie den Ordner `Claras Ferien 2026` → `Strand`: Die Dateien heissen jetzt z. B. `Strand_Wellen.jpg`.
+
+[WARNING]
+====
+Ändern Sie beim Umbenennen *nie die Endung* (z. B. `.jpg`) – sonst weiss der Mac nicht mehr, mit welchem Programm die Datei geöffnet wird.
+====
+
+=== Aufgabe 2: Dateitypen erkennen
+
+Suchen Sie in Ihren Übungsordnern je ein Beispiel und notieren Sie, welches Programm sich beim Doppelklick öffnet:
+
+[cols="1,2,2", options="header"]
+|===
+| Endung | Beispieldatei | Öffnet sich mit …
+
+| `.jpg`
+| `Strand_Wellen.jpg`
+|
+
+| `.docx`
+| `Packliste-Familie.docx`
+|
+
+| `.pdf`
+| `Beleg-Strom.pdf`
+|
+
+| `.zip`
+| `Unterlagen-Steuern-2025.zip`
+|
+|===
+
+[TIP]
+====
+Ein Doppelklick auf eine ZIP-Datei öffnet kein Fenster, sondern entpackt sie sofort.
+Löschen Sie den dabei entstandenen Ordner danach wieder.
+====
+
+=== Aufgabe 3: Mit einem anderen Programm öffnen
+
+. Rechtsklick auf `Strand_Wellen.jpg` → *«Öffnen mit»* → *«Safari»*.
+. Das Foto öffnet sich jetzt im Browser statt in Vorschau. Schliessen Sie das Fenster wieder.
+. Klicken Sie einmal auf `Strand_Wellen.jpg` und drücken Sie kbd:[Cmd+I] (Informationen).
+. Klappen Sie den Bereich *«Öffnen mit»* auf und schauen Sie, welches Programm eingetragen ist. *Ändern Sie nichts* und schliessen Sie das Fenster.
+
+[TIP]
+====
+«Öffnen mit» gilt nur für dieses eine Mal.
+Im Informationsfenster legen Sie mit *«Alle ändern …»* fest, was beim Doppelklick *immer* passiert.
+====
+
+=== Aufgabe 4: Fotos vom Smartphone übertragen
+
+Erstellen Sie zuerst den Zielordner: Im Finder unter *Bilder* einen Ordner `Smartphone` und darin `2026-11_Geburtstag`.
+Wählen Sie dann *eine* der drei Varianten.
+
+==== Variante A: Mit USB-Kabel und «Digitale Bilder» (iPhone und Android)
+
+. Verbinden Sie das Smartphone mit dem USB-Kabel mit dem Mac und *entsperren* Sie das Smartphone.
+** *iPhone:* Tippen Sie auf *«Vertrauen»* und geben Sie Ihren Code ein.
+** *Android:* Tippen Sie auf die Meldung «USB …» und wählen Sie *«Fotos übertragen»* bzw. *«PTP»*.
+. Öffnen Sie am Mac das Programm *Digitale Bilder*: kbd:[Cmd+Leertaste], `Digitale Bilder` eintippen, kbd:[Return].
+. Klicken Sie links auf Ihr Smartphone.
+. Wählen Sie unten bei *«Importieren nach»* → *«Andere …»* den Ordner `2026-11_Geburtstag`.
+. Markieren Sie 3–5 Fotos (kbd:[Cmd] gedrückt halten und klicken) und klicken Sie auf *«Importieren»*.
+
+==== Variante B: Automatisch mit iCloud-Fotos (iPhone)
+
+. Auf dem iPhone: *Einstellungen* → Ihr Name → *«iCloud»* → *«Fotos»* → *«Dieses iPhone synchronisieren»* einschalten.
+. Auf dem Mac: Öffnen Sie die *Fotos*-App → *«Fotos»* → *«Einstellungen …»* → *«iCloud»* → *«iCloud-Fotos»* einschalten.
+. Warten Sie, bis die Fotos erscheinen (WLAN verwenden!).
+. Ziehen Sie 3–5 Fotos aus der Fotos-App in den Finder-Ordner `2026-11_Geburtstag`.
+
+[NOTE]
+====
+iCloud-Fotos ist eine *Sicherung*: Alle Fotos werden automatisch in iCloud gespeichert.
+Achten Sie auf den Speicherplatz – kostenlos sind nur 5 GB.
+====
+
+==== Variante C: Drahtlos mit AirDrop (iPhone)
+
+. Öffnen Sie auf dem iPhone die *Fotos*-App und tippen Sie oben rechts auf *«Auswählen»*.
+. Wählen Sie 3–5 Fotos aus und tippen Sie auf das Teilen-Symbol (Quadrat mit Pfeil nach oben).
+. Tippen Sie auf *«AirDrop»* und wählen Sie Ihren Mac.
+. Die Fotos landen am Mac im Ordner *Downloads*. Verschieben Sie sie in den Ordner `2026-11_Geburtstag`.
+
+[TIP]
+====
+*Android-Smartphone ohne Kabel:* Laden Sie die Fotos auf `photos.google.com` (Google Fotos) im Browser herunter.
+====
+
+[TIP]
+====
+*iPhone-Fotos mit der Endung `.heic`:* Der Mac öffnet sie problemlos.
+Für Empfänger mit Windows-PC wandeln Sie sie in Aufgabe 6 in `.jpg` um.
+====
+
+=== Aufgabe 5: Fotos sinnvoll umbenennen
+
+Smartphone-Fotos heissen z. B. `IMG_4711.HEIC` – daraus wird niemand schlau.
+
+. Öffnen Sie den Ordner `2026-11_Geburtstag`.
+. Klicken Sie ein Foto an, drücken Sie kbd:[Return] und benennen Sie es um, z. B. `2026-11-28_Geburtstag_Torte.jpg`.
+. Achten Sie darauf, dass die Endung `.jpg` (oder `.heic`) erhalten bleibt.
+
+[TIP]
+====
+Mehrere Fotos auf einmal umbenennen: Fotos markieren → Rechtsklick → *«Umbenennen …»* → *«Format»* wählen, z. B. Name `Geburtstag` mit fortlaufender Nummer.
+====
+
+=== Aufgabe 6: Foto für E-Mail verkleinern
+
+Fotos vom Smartphone sind oft 3–5 MB gross – zu viel für eine E-Mail.
+
+. Rechtsklick auf das umbenannte Foto → *«Schnellaktionen»* → *«Bild konvertieren»*.
+. Wählen Sie Format *«JPEG»* und Bildgrösse *«Mittel»*. Klicken Sie auf *«In JPEG konvertieren»*.
+. Im selben Ordner erscheint eine verkleinerte Kopie. Benennen Sie sie mit dem Zusatz `_klein`, z. B. `2026-11-28_Geburtstag_Torte_klein.jpg`.
+. Vergleichen Sie die Grösse beider Dateien: Im Finder *«Darstellung»* → *«Als Liste»* (kbd:[Cmd+2]), Spalte *«Grösse»*.
+
+[TIP]
+====
+Das Original bleibt unverändert erhalten – Sie verkleinern immer nur eine *Kopie*.
+Alternativ in *Vorschau*: *«Werkzeuge»* → *«Grösse anpassen …»* – dort aber vorher eine Kopie anlegen (Rechtsklick → *«Duplizieren»*).
+====
+
+== Erfolgskontrolle
+
+Das haben Sie geschafft, wenn:
+
+* [ ] Im Finder die Dateiendungen (`.jpg`, `.pdf`, …) sichtbar sind
+* [ ] Sie wissen, welches Programm `.jpg`, `.docx`, `.pdf` und `.zip` öffnet
+* [ ] Im Ordner `Bilder/Smartphone/2026-11_Geburtstag` Ihre Fotos liegen
+* [ ] Mindestens ein Foto einen sprechenden Namen mit Datum hat
+* [ ] Eine verkleinerte Kopie (`…_klein.jpg`) existiert und deutlich kleiner ist als das Original

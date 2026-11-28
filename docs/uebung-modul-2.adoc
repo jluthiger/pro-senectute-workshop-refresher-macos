@@ -1,0 +1,104 @@
+= Übung Modul 2: Zwischenablage und Bildschirmfotos
+:lang: de
+:icons: font
+:experimental:
+
+== Szenario
+
+Beim Stöbern im Internet haben Sie ein wunderbares Rezept für einen Zitronenkuchen gefunden.
+Sie möchten den Rezepttext für sich speichern und einem Freund mitschicken.
+Dazu nutzen Sie die Zwischenablage und ein Bildschirmfoto (Screenshot).
+
+== Vorbereitung
+
+Kein Download nötig. Sie brauchen:
+
+* Einen Webbrowser (z. B. Safari)
+* Das Programm *TextEdit* (auf jedem Mac vorhanden)
+
+Öffnen Sie diese Rezeptseite im Browser:
+`https://www.chefkoch.de` (beliebiges Rezept wählen)
+
+== Aufgaben
+
+=== Aufgabe 1: Rezeptname kopieren und einfügen
+
+. Öffnen Sie *TextEdit*: kbd:[Cmd+Leertaste] drücken, `TextEdit` eintippen, kbd:[Return].
+. Klicken Sie auf *«Neues Dokument»*.
+. Wechseln Sie in den Browser und markieren Sie den *Titel des Rezepts*.
+. Drücken Sie kbd:[Cmd+C] (Kopieren).
+. Wechseln Sie zurück in TextEdit.
+. Drücken Sie kbd:[Cmd+V] (Einfügen).
+
+[TIP]
+====
+Zwischen Programmen wechseln: kbd:[Cmd+Tab] — halten Sie kbd:[Cmd] gedrückt und drücken Sie kbd:[Tab], bis das gewünschte Programm ausgewählt ist.
+====
+
+=== Aufgabe 2: Zutaten kopieren
+
+. Markieren Sie im Browser die *Zutatenliste* des Rezepts.
+. Drücken Sie kbd:[Cmd+C].
+. Wechseln Sie in TextEdit und klicken Sie ans Ende des Textes.
+. Drücken Sie kbd:[Return] für eine neue Zeile, dann kbd:[Cmd+V].
+
+[TIP]
+====
+Die Schrift aus der Webseite stört? Mit kbd:[Cmd+Option+Shift+V] fügen Sie nur den reinen Text ein – in der Schrift von TextEdit.
+====
+
+=== Aufgabe 3: Zwischenablageverlauf nutzen (ab macOS Tahoe)
+
+[NOTE]
+====
+Den Zwischenablageverlauf gibt es ab *macOS Tahoe (Version 26)*.
+Ihre Version sehen Sie unter Apple-Menü (Apfel oben links) → *«Über diesen Mac»*.
+Bei älteren Versionen lesen Sie die Aufgabe nur durch.
+====
+
+. Kopieren Sie im Browser noch einen weiteren Textabschnitt (z. B. die Zubereitungsschritte).
+. Öffnen Sie Spotlight mit kbd:[Cmd+Leertaste].
+. Drücken Sie kbd:[Cmd+4] – Sie sehen jetzt die zuletzt kopierten Einträge.
+. Wählen Sie den ersten Eintrag (Rezepttitel) und drücken Sie kbd:[Return], um ihn nochmals einzufügen.
+
+[TIP]
+====
+Erscheint kein Verlauf? Schalten Sie ihn ein unter *Systemeinstellungen* → *«Spotlight»* → *«Ergebnisse aus Zwischenablage»*.
+Dort legen Sie auch fest, wie lange der Verlauf verfügbar ist (z. B. 8 Stunden), und können ihn mit *«Zwischenablageverlauf löschen»* leeren.
+
+Der Verlauf kann auch Passwörter oder andere sensible Angaben enthalten, die Sie kopiert haben – löschen Sie ihn bei Bedarf.
+====
+
+=== Aufgabe 4: Bildschirmfoto erstellen
+
+. Wechseln Sie in den Browser mit dem Rezept.
+. Drücken Sie kbd:[Cmd+Ctrl+Shift+4]. Der Mauszeiger wird zum Fadenkreuz.
+. Ziehen Sie mit der Maus einen Rahmen um das Rezeptbild und den Titel.
+. Lassen Sie die Maustaste los – das Bildschirmfoto liegt jetzt in der Zwischenablage.
+
+[TIP]
+====
+Ohne kbd:[Ctrl] (also kbd:[Cmd+Shift+4]) wird das Bildschirmfoto als Datei auf dem *Schreibtisch* gespeichert.
+Mit kbd:[Cmd+Shift+5] öffnet sich eine Leiste mit allen Möglichkeiten.
+====
+
+=== Aufgabe 5: Bildschirmfoto in TextEdit einfügen
+
+. Wechseln Sie in TextEdit und klicken Sie ans Ende des Textes.
+. Drücken Sie kbd:[Cmd+V] – das Bildschirmfoto erscheint im Dokument.
+. Speichern Sie das Dokument mit kbd:[Cmd+S] unter dem Namen `Kuchenrezept` im Ordner *Dokumente*.
+
+[TIP]
+====
+Erscheint das Bild nicht? Dann ist das Dokument auf «reinen Text» eingestellt.
+Wählen Sie in TextEdit *«Format»* → *«In formatierten Text umwandeln»* und fügen Sie erneut ein.
+====
+
+== Erfolgskontrolle
+
+Das haben Sie geschafft, wenn:
+
+* [ ] Rezeptname und Zutaten in TextEdit stehen
+* [ ] Sie wissen, wie Sie mit kbd:[Cmd+Tab] zwischen Programmen wechseln
+* [ ] Ein Bildschirmfoto des Rezepts erstellt wurde
+* [ ] Das Dokument `Kuchenrezept` mit dem Bildschirmfoto im Ordner Dokumente gespeichert ist

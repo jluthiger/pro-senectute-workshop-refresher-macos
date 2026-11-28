@@ -1,0 +1,78 @@
+= Übung Modul 4: Programme installieren
+:lang: de
+:icons: font
+:experimental:
+
+== Szenario
+
+Sie möchten am Computer Radio hören – zum Beispiel während Sie Dokumente bearbeiten.
+Im App Store gibt es dafür kostenlose Apps.
+In dieser Übung suchen Sie eine Radio-App, installieren sie, probieren sie kurz aus und löschen sie anschliessend wieder.
+
+== Vorbereitung
+
+Kein Download nötig. Sie brauchen:
+
+* Eine aktive Internetverbindung
+* Ihren Apple Account (E-Mail-Adresse und Passwort)
+
+== Aufgaben
+
+=== Aufgabe 1: App Store öffnen
+
+. Drücken Sie kbd:[Cmd+Leertaste], tippen Sie `App Store` und drücken Sie kbd:[Return].
+. Der App Store öffnet sich.
+
+[TIP]
+====
+Alternativ: Apple-Menü (Apfel oben links) → *«App Store …»*.
+====
+
+=== Aufgabe 2: Radio-App suchen
+
+. Klicken Sie oben links in das Suchfeld des App Stores.
+. Tippen Sie `Radio` und drücken Sie kbd:[Return].
+. Schauen Sie sich die Ergebnisse an: Achten Sie auf *Bewertungen* (Sterne) und den Hinweis *«Gratis»* bzw. *«Laden»*.
+
+Wählen Sie eine kostenlose App mit guten Bewertungen, zum Beispiel *myTuner Radio*.
+
+=== Aufgabe 3: App installieren
+
+. Klicken Sie auf die gewählte App.
+. Lesen Sie kurz die Beschreibung und Bewertungen.
+. Klicken Sie auf *«Laden»* und dann auf *«Installieren»*.
+. Bestätigen Sie mit Ihrem Passwort oder per *Touch ID* (Fingerabdruck).
+. Warten Sie, bis die Installation abgeschlossen ist.
+
+[TIP]
+====
+Viele kostenlose Apps bieten *«In-App-Käufe»* an.
+Sie müssen nichts kaufen – schliessen Sie solche Angebote einfach.
+====
+
+=== Aufgabe 4: App öffnen und ausprobieren
+
+. Klicken Sie nach der Installation auf *«Öffnen»*.
+. Suchen Sie einen Schweizer Sender (z. B. *SRF 1* oder *Radio Pilatus*).
+. Hören Sie einen Moment zu.
+
+=== Aufgabe 5: App löschen
+
+. Öffnen Sie den Finder und klicken Sie links auf *Programme*.
+. Suchen Sie die Radio-App in der Liste.
+. Rechtsklick auf die App → *«In den Papierkorb legen»*.
+. Bestätigen Sie mit Ihrem Passwort oder Touch ID, falls gefragt.
+
+[TIP]
+====
+Alternativ: *Systemeinstellungen* → *«Allgemein»* → *«Speicher»* → bei *«Programme»* auf das ⓘ klicken → App auswählen → *«Löschen»*.
+====
+
+== Erfolgskontrolle
+
+Das haben Sie geschafft, wenn:
+
+* [ ] Sie eine Radio-App aus dem App Store installiert haben
+* [ ] Sie erfolgreich einen Radiosender gehört haben
+* [ ] Die App anschliessend gelöscht wurde
+* [ ] Die App nicht mehr im Ordner *Programme* erscheint

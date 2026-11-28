@@ -1,0 +1,604 @@
+= macOS Refresher – Kursprogramm
+:author_1: Pro Senectute Luzern
+:author_2: Jürg Luthiger
+:revnumber: 2.0
+:lang: de
+:toc:
+:toc-title: Inhaltsverzeichnis
+:toclevels: 3
+:icons: font
+:experimental:
+:numbered:
+:kurs-url: https://jluthiger.github.io/pro-senectute-workshop-refresher-macos/
+
+== Kursüberblick
+
+=== Zielgruppe
+
+Seniorinnen und Senioren mit Grundkenntnissen in macOS, die ihren Mac noch sicherer und effizienter nutzen möchten.
+
+=== Lernziele
+
+Nach dem Kurs können die Teilnehmenden:
+
+* Den Finder gezielt einsetzen und Ordnerstrukturen sinnvoll anlegen
+* Die Zwischenablage verwenden und Bildschirmfotos (Screenshots) erstellen
+* PDF- und ZIP-Dateien öffnen, erstellen und bearbeiten
+* Programme selbstständig installieren und wieder löschen
+* iCloud Drive zur Sicherung ihrer Dateien einsetzen
+* Dateitypen erkennen und mit dem passenden Programm öffnen
+* Fotos vom Smartphone auf den Mac übertragen, ordnen und verkleinern
+* KI-Assistenten (z. B. ChatGPT) im Alltag sinnvoll und datenschutzbewusst nutzen
+
+=== Voraussetzungen
+
+* Grundlagenkenntnisse macOS
+* Eigener Mac-Laptop (MacBook) mit macOS 14 oder neuer
+* Details: link:voraussetzungen.html[Voraussetzungen für die Teilnahme]
+
+=== Zeitplan
+
+[cols="^1,4,^1", options="header"]
+|===
+| Tag | Inhalt | Zeit
+
+| *Tag 1*
+| Finder, Ordnerstrukturen, Zwischenablage, Bildschirmfotos, PDF & ZIP
+| 09:00–12:00
+
+| *Tag 2*
+| Programme installieren, iCloud Drive, Dateitypen und Fotos vom Smartphone, KI sicher nutzen
+| 09:00–12:00
+|===
+
+=== So arbeiten Sie mit dieser Unterlage
+
+Diese Unterlage begleitet Sie im Kurs und eignet sich auch zum *selbstständigen Arbeiten zu Hause* – zum Wiederholen oder wenn Sie einen Kurstag verpasst haben.
+
+Jedes Modul ist gleich aufgebaut:
+
+. *Theorie* – kurze Erklärung der wichtigsten Begriffe
+. *Praxis* – die Schritte im Überblick
+. *Übung* – eine Aufgabe mit genauer Schritt-für-Schritt-Anleitung und Erfolgskontrolle zum Abhaken
+
+Die Zeiten in Klammern hinter den Modultiteln gelten für den Kurs. Zu Hause bestimmen Sie Ihr Tempo selbst.
+
+[NOTE]
+====
+*Die Tasten am Mac:*
+
+* kbd:[Cmd] – die Befehlstaste ⌘ (beschriftet mit «cmd»), neben der Leertaste
+* kbd:[Option] – die Wahltaste ⌥ (beschriftet mit «option» oder «alt»)
+* kbd:[Ctrl] – die Control-Taste ⌃ (beschriftet mit «control»)
+* kbd:[Shift] – die Umschalttaste ⇧ für Grossbuchstaben
+* kbd:[Return] – die Eingabetaste ⏎
+
+kbd:[Cmd+C] bedeutet: kbd:[Cmd] gedrückt halten, dann kurz kbd:[C] drücken.
+====
+
+==== Selbststudium zu Hause
+
+Arbeiten Sie die Module *in der angegebenen Reihenfolge* durch – einige Übungen bauen aufeinander auf.
+
+[cols="3,^1,3", options="header"]
+|===
+| Modul | Zeitbedarf | Das brauchen Sie
+
+| 1 – Finder und Ordnerstrukturen
+| ca. 60 Min.
+| Übungsdateien `kurs-dateien-modul1.zip`
+
+| 2 – Zwischenablage und Bildschirmfotos
+| ca. 45 Min.
+| Internetverbindung
+
+| 3 – PDF- und ZIP-Dateien
+| ca. 40 Min.
+| Übungsdateien `kurs-dateien-modul3.zip`
+
+| 4 – Programme installieren
+| ca. 40 Min.
+| Internetverbindung, Apple Account
+
+| 5 – iCloud Drive
+| ca. 25 Min. (+ 30 Min. Zusatzaufgabe «Dokumente teilen»)
+| Apple Account, Ergebnisse aus Modul 1 und 3
+
+| 6 – Dateitypen und Fotos vom Smartphone
+| ca. 50 Min.
+| Smartphone mit USB-Kabel (oder iPhone mit iCloud-Fotos/AirDrop), Ordner aus Modul 1 und 3
+
+| 7 – KI sicher nutzen
+| ca. 40 Min.
+| Internetverbindung, Ordner aus Modul 1
+|===
+
+[TIP]
+====
+*Tipps für das Lernen zu Hause:*
+
+* Nehmen Sie sich pro Tag höchstens ein bis zwei Module vor und machen Sie Pausen.
+* Lesen Sie zuerst die Theorie, lösen Sie dann die Übung am eigenen Mac.
+* Haken Sie am Ende jeder Übung die Erfolgskontrolle ab.
+* Wiederholen Sie eine Übung nach einigen Tagen – so bleibt das Gelernte haften.
+====
+
+[NOTE]
+====
+*Wenn etwas nicht klappt:*
+
+* kbd:[Esc] schliesst die meisten Menüs und Dialoge, ohne etwas zu verändern.
+* kbd:[Cmd+Z] macht den letzten Schritt rückgängig (z. B. eine versehentlich verschobene Datei).
+* Sieht ein Fenster bei Ihnen etwas anders aus als beschrieben? macOS wird laufend aktualisiert – suchen Sie nach einem ähnlich lautenden Begriff.
+* Notieren Sie offene Fragen und bringen Sie diese in den Kurs mit.
+====
+
+==== Unterlage drucken
+
+Sie können diese Unterlage mit allen Übungen ausdrucken:
+
+. Öffnen Sie die Kurswebseite im Browser: {kurs-url}
+. Drücken Sie kbd:[Cmd+P].
+. Wählen Sie Ihren Drucker – oder unten links *«PDF»* → *«Als PDF sichern»*, um die Unterlage als PDF-Datei zu speichern.
+. Klicken Sie auf *«Drucken»*.
+
+Jeder Kurstag und jedes Modul beginnt auf einer neuen Seite. Sie können also auch nur einzelne Module drucken (Seitenbereich im Druckdialog angeben).
+
+Die Übungsdateien (ZIP) finden Sie auf der Kurswebseite beim jeweiligen Modul.
+
+==== Vorbereitung: Mein Setup
+
+Es lohnt sich, im Vorfeld Gedanken über das eigene Setup (Geräte, Apple Account, iCloud) zu machen.
+Dafür steht eine link:mein-setup.pdf[Vorlage «Mein Setup»] zur Verfügung, die Sie selbst oder gemeinsam mit der Kursleitung ausfüllen können. Leitfragen:
+
+* *Kennen Sie Ihren Cloud-Dienst?* Welcher Anbieter? Welche Funktionen nutzen Sie bereits?
+* *Haben Sie Ihren Benutzeraccount?* Zugangsdaten, Postfach, Rechte etc.
+* *Kennen Sie die URL des Cloud-Diensts?* Damit Sie sich direkt einloggen können.
+
+<<<
+
+== Tag 1 – Dateien und praktische macOS-Funktionen
+
+=== Begrüssung und Einführung (09:00–09:15)
+
+* Vorstellungsrunde: Name und Erwartungen
+* Kursüberblick: Was lernen wir heute und morgen?
+* Mac mit dem Kurs-WLAN verbinden
+* Eigene macOS-Version notieren: Apple-Menü (oben links) → *«Über diesen Mac»*
+* Praktischer Hinweis: Ruhig Fragen stellen, es gibt kein «Zu-langsam»
+
+---
+
+=== Modul 1: Finder und Ordnerstrukturen (09:15–10:30)
+
+==== Theorie: Finder
+
+Der *Finder* ist das zentrale Werkzeug zur Verwaltung von Dateien und Ordnern auf Ihrem Mac.
+Sein Symbol (blau-weisses Gesicht) ist immer ganz links im Dock.
+
+[TIP]
+====
+*Wichtige Begriffe:*
+
+* *Ordner:* Digitale «Mappe», die Dateien organisiert
+* *Datei:* Dokument, Bild, Video oder sonstiger Inhalt
+* *Seitenleiste:* Links im Finder-Fenster – Schnellzugriff auf Schreibtisch, Dokumente, Downloads, iCloud Drive
+* *Pfad:* Die «Adresse» einer Datei auf dem Computer (z. B. `Benutzer/Anna/Dokumente`); einblenden mit *«Darstellung»* → *«Pfadleiste einblenden»*
+====
+
+==== Theorie: Sinnvolle Ordnerstruktur
+
+Eine gute Ordnerstruktur hilft, Dateien schnell wiederzufinden.
+
+[TIP]
+====
+*Bewährte Namensstrategien:*
+
+* Datum voranstellen: `2026-04-10_Rezept.pages`
+* Themen gruppieren: `Finanzen`, `Gesundheit`, `Fotos`
+* Keine Sonderzeichen in Dateinamen
+* Finden statt suchen: Mit *Spotlight* (kbd:[Cmd+Leertaste]) finden Sie jede Datei über ihren Namen
+====
+
+==== Praxis: Finder erkunden
+
+. Finder öffnen (Symbol im Dock, neues Fenster mit kbd:[Cmd+N])
+. Eigene Ordnerstruktur ansehen: Dokumente, Bilder, Schreibtisch
+. Neuen Ordner anlegen: Rechtsklick → «Neuer Ordner» oder kbd:[Cmd+Shift+N]
+. Datei umbenennen: Datei anklicken → kbd:[Return]
+. Datei verschieben per Drag-and-Drop
+. Datei kurz ansehen ohne Programm: kbd:[Leertaste] (Schnellansicht)
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 60 Minuten +
+*Übungsdateien:* link:beispieldateien/kurs-dateien-modul1.zip[kurs-dateien-modul1.zip] (auf der Kurswebseite) +
+*Übungsblatt einzeln:* link:uebung-modul-1.html[Übung Modul 1 öffnen]
+====
+
+include::uebung-modul-1.adoc[leveloffset=+3]
+
+---
+
+=== Pause (10:30–10:45)
+
+<<<
+
+=== Modul 2: Zwischenablage und Bildschirmfotos (10:45–11:20)
+
+==== Theorie: Zwischenablage
+
+Die *Zwischenablage* ist ein temporärer Speicher für kopierten Text, Bilder oder Dateien.
+
+[TIP]
+====
+*Wichtige Tastenkombinationen:*
+
+* kbd:[Cmd+C] – Kopieren
+* kbd:[Cmd+X] – Ausschneiden (bei Text)
+* kbd:[Cmd+V] – Einfügen
+* kbd:[Cmd+Option+V] – Datei im Finder verschieben (nach kbd:[Cmd+C])
+* kbd:[Cmd+Leertaste], dann kbd:[Cmd+4] – Zwischenablageverlauf (ab macOS Tahoe)
+
+*Universelle Zwischenablage:* Was Sie auf dem iPhone kopieren, können Sie auf dem Mac einfügen – und umgekehrt (gleicher Apple Account, WLAN und Bluetooth eingeschaltet).
+====
+
+==== Theorie: Bildschirmfotos
+
+Mit macOS können Sie ganz einfach Bildschirmfotos (Screenshots) erstellen.
+Sie werden standardmässig als Datei auf dem *Schreibtisch* gespeichert.
+
+[TIP]
+====
+*Bildschirmfoto-Methoden:*
+
+* kbd:[Cmd+Shift+3] – Ganzen Bildschirm aufnehmen
+* kbd:[Cmd+Shift+4] – Ausschnitt mit der Maus wählen
+* kbd:[Cmd+Shift+4], dann kbd:[Leertaste] – Ein Fenster aufnehmen
+* kbd:[Cmd+Shift+5] – Leiste mit allen Möglichkeiten (auch Bildschirmaufnahme als Video)
+* Zusätzlich kbd:[Ctrl] gedrückt halten – Bild kommt in die Zwischenablage statt auf den Schreibtisch
+====
+
+[TIP]
+====
+*Mit mehreren Fenstern arbeiten:*
+
+* kbd:[Cmd+Tab] – Zwischen Programmen wechseln
+* kbd:[Ctrl+Pfeil nach oben] – *Mission Control*: alle offenen Fenster und Schreibtische auf einen Blick
+* Maus auf den grünen Knopf oben links im Fenster halten – Fenster links oder rechts am Bildschirm anordnen
+====
+
+==== Praxis: Zwischenablage und Bildschirmfotos
+
+. Text aus einer Webseite kopieren und in TextEdit einfügen
+. Zwischenablageverlauf ausprobieren (ab macOS Tahoe)
+. Bildschirmfoto eines Ausschnitts erstellen mit kbd:[Cmd+Ctrl+Shift+4]
+. Bildschirmfoto in einem Dokument einfügen
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 45 Minuten +
+*Übungsblatt einzeln:* link:uebung-modul-2.html[Übung Modul 2 öffnen]
+====
+
+include::uebung-modul-2.adoc[leveloffset=+3]
+
+<<<
+
+=== Modul 3: PDF- und ZIP-Dateien (11:20–12:00)
+
+==== Theorie: PDF-Dateien
+
+Das *PDF-Format* (Portable Document Format) ist ideal für Dokumente, die nicht verändert werden sollen.
+Auf dem Mac ist das Programm *Vorschau* der Alleskönner für PDF-Dateien.
+
+[TIP]
+====
+* PDF öffnen: Doppelklick öffnet es in *Vorschau*
+* PDF erstellen: In jedem Programm *«Ablage»* → *«Drucken»* → unten links *«PDF»* → *«Als PDF sichern»*
+* PDFs zusammenführen: Dateien markieren → Rechtsklick → *«Schnellaktionen»* → *«PDF erstellen»*
+* PDF bearbeiten: In Vorschau Text markieren, Notizen hinzufügen oder unterschreiben (*«Werkzeuge»* → *«Anmerken»*)
+====
+
+==== Theorie: ZIP-Dateien
+
+*ZIP-Dateien* sind komprimierte Archive, die mehrere Dateien in einer einzigen Datei bündeln.
+
+[TIP]
+====
+* ZIP öffnen: Doppelklick – der Mac entpackt den Inhalt in einen Ordner daneben
+* ZIP erstellen: Dateien markieren → Rechtsklick → *«… komprimieren»* (es entsteht `Archiv.zip`)
+====
+
+==== Praxis: PDF und ZIP
+
+. Dokument als PDF sichern («Drucken» → «PDF» → «Als PDF sichern»)
+. Zwei PDFs zu einem zusammenführen
+. ZIP-Datei entpacken
+. Mehrere Dateien zu einer ZIP-Datei zusammenfassen
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 40 Minuten +
+*Übungsdateien:* link:beispieldateien/kurs-dateien-modul3.zip[kurs-dateien-modul3.zip] (auf der Kurswebseite) +
+*Übungsblatt einzeln:* link:uebung-modul-3.html[Übung Modul 3 öffnen]
+====
+
+include::uebung-modul-3.adoc[leveloffset=+3]
+
+<<<
+
+== Tag 2 – Programme, iCloud, Fotos und KI
+
+=== Begrüssung und Rückblick (09:00–09:10)
+
+* Kurze Wiederholung von Tag 1
+* Fragen beantworten
+
+---
+
+=== Modul 4: Programme installieren (09:10–09:50)
+
+==== Theorie: Programme installieren
+
+Neue Programme (Apps) können sicher aus dem *App Store* oder von vertrauenswürdigen Websites heruntergeladen werden.
+
+[TIP]
+====
+*Wichtige Hinweise:*
+
+* Bevorzugt den App Store verwenden – Apple prüft dort alle Apps
+* Bei Websites: Nur von bekannten, seriösen Anbietern herunterladen (direkt beim Hersteller, nicht über Werbeanzeigen)
+* Download-Programme kommen meist als `.dmg`-Datei: Doppelklick, dann die App in den Ordner *Programme* ziehen, danach die `.dmg` auswerfen und löschen
+* Warnt der Mac, dass eine App «nicht geöffnet werden kann»: Nicht einfach übergehen – nur bei bekannten Anbietern unter *Systemeinstellungen* → *«Datenschutz & Sicherheit»* erlauben
+====
+
+==== Praxis: Programme installieren und löschen
+
+. App Store öffnen und eine App suchen (z. B. «Radio»)
+. App installieren
+. Installierte Programme anzeigen: Finder → *Programme*
+. Programm löschen: Rechtsklick → «In den Papierkorb legen»
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 40 Minuten +
+*Übungsblatt einzeln:* link:uebung-modul-4.html[Übung Modul 4 öffnen]
+====
+
+include::uebung-modul-4.adoc[leveloffset=+3]
+
+<<<
+
+=== Modul 5: iCloud Drive optimal einsetzen (09:50–10:15)
+
+==== Theorie: iCloud
+
+*iCloud* ist der Cloud-Speicher von Apple. Eine *Cloud* ist ein Speicher im Internet: Ihre Dateien liegen zusätzlich auf Servern von Apple und sind so auf allen Ihren Geräten verfügbar und gesichert.
+
+[TIP]
+====
+*Die wichtigsten iCloud-Dienste:*
+
+* *iCloud Drive:* Dateien und Ordner – im Finder in der Seitenleiste
+* *iCloud-Fotos:* Alle Fotos automatisch auf allen Geräten (siehe Modul 6)
+* *Kontakte, Kalender, Notizen, Erinnerungen:* Überall gleich, auf Mac, iPhone und iPad
+* *icloud.com:* Zugriff im Browser – auch von einem fremden oder Windows-Computer
+
+*Speicherplatz:* 5 GB sind kostenlos, mehr gibt es mit *iCloud+* gegen eine monatliche Gebühr.
+====
+
+[NOTE]
+====
+*Schreibtisch- & Dokumente-Ordner:* Unter *Systemeinstellungen* → Ihr Name → *«iCloud»* → *«iCloud Drive»* können Sie diese beiden Ordner automatisch in iCloud sichern lassen.
+Das ist praktisch, braucht aber schnell mehr als die kostenlosen 5 GB.
+====
+
+==== Praxis: iCloud Drive nutzen
+
+. iCloud-Einstellungen prüfen (Systemeinstellungen → Ihr Name → iCloud)
+. Datei in iCloud Drive speichern
+. iCloud Drive im Browser öffnen (icloud.com)
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 25 Minuten, Zusatzaufgabe ca. 30 Minuten +
+*Übungsblatt einzeln:* link:uebung-modul-5.html[Übung Modul 5 öffnen]
+====
+
+include::uebung-modul-5.adoc[leveloffset=+3]
+
+---
+
+=== Pause (10:15–10:30)
+
+<<<
+
+=== Modul 6: Dateitypen und Fotos vom Smartphone (10:30–11:20)
+
+==== Theorie: Dateitypen und passende Programme
+
+Die *Endung* hinter dem Punkt im Dateinamen verrät den Dateityp – und damit, welches Programm die Datei öffnet.
+macOS blendet die Endungen oft aus; unter *«Finder»* → *«Einstellungen»* → *«Erweitert»* → *«Alle Dateinamensuffixe einblenden»* werden sie sichtbar.
+
+[cols="1,2,2", options="header"]
+|===
+| Endung | Dateityp | Programm (Beispiel)
+
+| `.pages` | Textdokument (Apple) | Pages
+| `.docx` | Textdokument (Word) | Pages, Microsoft Word
+| `.xlsx` | Tabelle | Numbers, Microsoft Excel
+| `.pdf` | Unveränderbares Dokument | Vorschau
+| `.txt`, `.rtf` | Text | TextEdit
+| `.jpg`, `.png` | Foto, Bild | Vorschau, Fotos
+| `.heic` | Foto vom iPhone | Vorschau, Fotos
+| `.mp4`, `.mov` | Video | QuickTime Player
+| `.mp3` | Musik, Tonaufnahme | Musik, QuickTime Player
+| `.zip` | Komprimiertes Archiv | Archivierungsprogramm (automatisch)
+| `.dmg` | Programm-Installation | Finder (siehe Modul 4)
+|===
+
+[TIP]
+====
+* *Doppelklick* öffnet die Datei mit dem *Standardprogramm*.
+* *Rechtsklick → «Öffnen mit»* wählt einmalig ein anderes Programm.
+* *Datei anklicken → kbd:[Cmd+I] → «Öffnen mit» → «Alle ändern …»* legt fest, welches Programm immer verwendet wird.
+====
+
+==== Theorie: Fotos vom Smartphone
+
+Fotos auf dem Smartphone sind nicht gesichert: Geht das Gerät verloren, sind die Bilder weg.
+Übertragen Sie Ihre Fotos deshalb regelmässig auf den Mac – oder sichern Sie sie automatisch in iCloud.
+
+[TIP]
+====
+*Drei Wege auf den Mac:*
+
+* *USB-Kabel + «Digitale Bilder»:* Smartphone anschliessen, entsperren, Zielordner wählen, importieren (iPhone und Android)
+* *iCloud-Fotos (iPhone):* Fotos erscheinen automatisch in der Fotos-App auf dem Mac – zugleich eine Sicherung
+* *AirDrop (iPhone):* Fotos drahtlos senden, sie landen im Ordner Downloads – keine Sicherung
+
+*Danach:*
+
+* In Ordnern ablegen, z. B. `Bilder/Smartphone/2026-11_Geburtstag`
+* Sprechend umbenennen: `2026-11-28_Geburtstag_Torte.jpg` statt `IMG_4711.HEIC`
+* Für E-Mails verkleinern: Rechtsklick → «Schnellaktionen» → «Bild konvertieren» (erstellt eine Kopie)
+====
+
+==== Praxis: Dateitypen und Fotos
+
+. Dateiendungen im Finder einblenden
+. Dateitypen und ihre Programme erkennen, «Öffnen mit» ausprobieren
+. Fotos vom Smartphone übertragen (USB-Kabel, iCloud-Fotos oder AirDrop)
+. Fotos umbenennen und ein Foto für die E-Mail verkleinern
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 50 Minuten +
+*Übungsblatt einzeln:* link:uebung-modul-6.html[Übung Modul 6 öffnen]
+====
+
+include::uebung-modul-6.adoc[leveloffset=+3]
+
+<<<
+
+=== Modul 7: KI sicher nutzen (11:20–11:50)
+
+==== Theorie: KI als Assistent
+
+*KI-Assistenten* wie ChatGPT, Microsoft Copilot oder Google Gemini helfen bei Struktur, Ideen und Formulierungen.
+Auf neueren Macs (mit Apple-Chip) gibt es zusätzlich *Apple Intelligence*: Mit den *Schreibwerkzeugen* (Text markieren → Rechtsklick → «Schreibwerkzeuge») lassen sich Texte direkt in Mail, Pages oder Notizen überarbeiten.
+
+[TIP]
+====
+*Sinnvolle Einsatzbereiche:*
+
+* *E-Mails und Briefe:* Stichworte eingeben und einen höflichen Text formulieren lassen (z. B. Reklamation, Anfrage an ein Hotel, Absage)
+* *Ferienplanung:* Reiserouten und Ausflugsideen entwerfen lassen
+* *Dokumente:* Gliederungen erstellen, lange Texte zusammenfassen, Rechtschreibung und Stil prüfen
+* *Alltag:* Komplizierte Themen einfach erklären lassen – z. B. _«Welches sind die wichtigsten Tastenkürzel für macOS?»_
+====
+
+==== Theorie: Datenschutz – was nicht in die KI gehört
+
+Grundregel: Die KI ist ein kluger Assistent – aber sie erhält *keine persönlichen Daten*.
+Eingaben können gespeichert und zum Training der KI verwendet werden.
+
+[WARNING]
+====
+*Diese Daten niemals eingeben:*
+
+* *Identität:* Vollständiger Name, Adresse, Telefonnummer, E-Mail-Adresse, Geburtsdatum, AHV-Nummer
+* *Finanzen:* IBAN, Kreditkartennummer, Steuererklärung, Kontostand
+* *Zugangsdaten:* Passwörter, PINs, Bestätigungscodes
+* *Gesundheit und Recht:* Arztberichte, Diagnosen, Medikamentenpläne, vertrauliche Verträge
+* *Daten anderer Personen:* Namen, Fotos oder private E-Mails von Familie und Freunden
+====
+
+[TIP]
+====
+*So schützen Sie sich:*
+
+* *Platzhalter verwenden:* Statt echter Angaben `[Name]`, `[Adresse]`, `[Policennummer]` schreiben und die echten Daten erst im eigenen Dokument einsetzen
+* *Keine ganzen Dokumente hochladen:* Nur den benötigten Textabschnitt kopieren (kbd:[Cmd+C] / kbd:[Cmd+V]) – ohne Name und Adresse
+* *Einstellungen prüfen:* Im KI-Dienst unter «Datenschutz» bzw. «Datenkontrollen» das Training mit den eigenen Unterhaltungen ausschalten
+* *Fakten nachprüfen:* Öffnungszeiten, Zugverbindungen oder Fristen immer mit einer normalen Websuche kontrollieren – die KI kann sich irren
+====
+
+==== Praxis: KI ausprobieren
+
+. KI-Assistenten öffnen (z. B. chatgpt.com)
+. Brief mit Platzhaltern formulieren lassen
+. Text nach TextEdit kopieren und Platzhalter ersetzen
+. Ferienidee entwerfen lassen und eine Angabe per Websuche nachprüfen
+. Datenschutz-Einstellungen ansehen
+
+[NOTE]
+====
+*Zeitbedarf zu Hause:* ca. 40 Minuten +
+*Übungsblatt einzeln:* link:uebung-modul-7.html[Übung Modul 7 öffnen]
+====
+
+include::uebung-modul-7.adoc[leveloffset=+3]
+
+---
+
+=== Abschluss und Fragen (11:50–12:00)
+
+* Offene Fragen beantworten
+* Wichtigste Tipps zusammenfassen
+* Feedback: Was hat Ihnen gefallen, was könnte besser werden?
+* Hinweis auf weitere Kurse und Ressourcen bei Pro Senectute
+
+<<<
+
+== Auf einen Blick
+
+=== Wichtige Tastenkombinationen
+
+[cols="1,3", options="header"]
+|===
+| Tasten | Funktion
+
+| kbd:[Cmd+Leertaste] | Spotlight-Suche: Programme und Dateien finden
+| kbd:[Cmd+N] | Neues Finder-Fenster (im Finder)
+| kbd:[Cmd+Shift+N] | Neuer Ordner (im Finder)
+| kbd:[Leertaste] | Datei kurz ansehen – Schnellansicht (im Finder)
+| kbd:[Cmd+Backspace] | Ausgewählte Datei in den Papierkorb legen
+| kbd:[Cmd+C] | Kopieren
+| kbd:[Cmd+X] | Ausschneiden
+| kbd:[Cmd+V] | Einfügen
+| kbd:[Cmd+Z] | Letzten Schritt rückgängig machen
+| kbd:[Cmd+Shift+3] | Bildschirmfoto des ganzen Bildschirms
+| kbd:[Cmd+Shift+4] | Bildschirmfoto eines Ausschnitts
+| kbd:[Cmd+Shift+5] | Bildschirmfoto-Leiste mit allen Möglichkeiten
+| kbd:[Cmd+Tab] | Zwischen Programmen wechseln
+| kbd:[Ctrl+Pfeil nach oben] | Mission Control: alle Fenster und Schreibtische
+| kbd:[Ctrl+Pfeil nach links] / kbd:[Ctrl+Pfeil nach rechts] | Zum Schreibtisch links / rechts wechseln
+| kbd:[Cmd+,] | Einstellungen des aktiven Programms
+| kbd:[Cmd+P] | Drucken (auch «Als PDF sichern»)
+| kbd:[Cmd+T] | Neuen Browser-Tab öffnen
+| kbd:[Cmd+Q] | Programm beenden
+| kbd:[Esc] | Menü oder Dialog schliessen
+|===
+
+=== KI-Merkregeln
+
+* Keine persönlichen Daten eingeben – Platzhalter wie `[Name]` verwenden.
+* Keine ganzen Dokumente hochladen – nur den benötigten Textabschnitt.
+* Angaben der KI auf der offiziellen Website nachprüfen.
+
+=== Zum Weiterschauen
+
+* *Schreibtisch* – YouTube-Video link:https://www.youtube.com/watch?v=plyPws6H2vI["Hör auf Fenster zu minimieren und mach DAS",window=_blank]
+* *Kontrollzentrum* – YouTube-Video link:https://www.youtube.com/watch?v=FnDEdBmC5Lw["Du hast GENIALSTE Funktion in macOS Tahoe übersehen!",window=_blank]
+* *Option-Taste* – YouTube-Video link:https://www.youtube.com/watch?v=mcrwftiISvg["macOS ist GENIAL, wenn du diese Taste kennst!",window=_blank]
+
+=== Meine Notizen
+
+{empty} +
+{empty} +
+{empty} +
+{empty} +
+{empty} +
+{empty} +

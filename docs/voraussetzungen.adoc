@@ -8,7 +8,7 @@ Damit Sie erfolgreich am Kurs teilnehmen können, benötigen Sie:
 ** macOS 14 oder neuer
 * Maus (empfohlen – erleichtert das Arbeiten am Laptop)
 * Internetverbindung (WLAN steht zur Verfügung)
-* evtl. Smartphone
+* evtl. Smartphone mit passendem USB-Kabel (für die Übung «Fotos vom Smartphone»)
 
 == Software
 
@@ -21,6 +21,8 @@ Ein Apple Account ist *nicht zwingend erforderlich*, aber hilfreich, um bestimmt
 
 *Wollen Sie aber iCloud-Dienste nutzen, um z.B. Dateien oder Fotos zentral zu speichern und mit anderen Geräten zu synchronisieren, benötigen Sie zwingend einen Apple Account.* Falls Sie noch keinen Apple Account besitzen, können Sie diesen kostenlos erstellen unter:
 link:https://appleid.apple.com/account#!&page=create[https://appleid.apple.com]
+
+Der Apple Account wird auch für den *App Store* benötigt (Modul «Programme installieren»).
 
 *Hinweis:* Im Kurs werden wir iCloud thematisieren, aber die Nutzung ist schlussendlich freiwillig.
 
@@ -39,3 +41,5 @@ Wenn Sie ein Notebook verwenden, schliessen Sie es während des Kurses an das Ne
 * Grundkenntnisse im Umgang mit Maus, Tastatur und Dateiablage
 * Fähigkeit, ein Programm zu öffnen und Dateien zu speichern
 * Grundverständnis, wie Fotos von Smartphone oder Kamera übertragen werden
+
+link:index.html[Zurück zum Kursprogramm]
