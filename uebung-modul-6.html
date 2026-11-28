@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Asciidoctor 2.0.20">
-<title>Zwischenablage &amp; Multitasking</title>
+<meta name="generator" content="Asciidoctor 2.0.26">
+<title>Übung Modul 6: Dateitypen und Fotos vom Smartphone</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -116,7 +116,6 @@ h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title str
 :not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
 pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
 pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
-pre>code{display:block}
 pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
 em em{font-style:normal}
 strong strong{font-weight:400}
@@ -140,7 +139,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #content::before{content:none}
 #header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
 #header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
-#header>h1:only-child,body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
 #header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
 #header .details span:first-child{margin-left:-.125em}
 #header .details span.email a{color:rgba(0,0,0,.85)}
@@ -162,6 +161,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #toctitle{color:#7a2518;font-size:1.2em}
 @media screen and (min-width:768px){#toctitle{font-size:1.375em}
 body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
 #toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
 #toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
 #toc.toc2>ul{font-size:.9em;margin-bottom:0}
@@ -218,6 +218,7 @@ table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
 .literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
 .literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
 .listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
 .listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
 .listingblock:hover code[data-lang]::before{display:block}
 .listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
@@ -327,7 +328,7 @@ a.image{text-decoration:none;display:inline-block}
 a.image object{pointer-events:none}
 sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
 sup.footnote a,sup.footnoteref a{text-decoration:none}
-sup.footnote a:active,sup.footnoteref a:active{text-decoration:underline}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
 #footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
 #footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
 #footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
@@ -436,72 +437,393 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </head>
 <body class="article">
 <div id="header">
-<h1>Zwischenablage &amp; Multitasking</h1>
+<h1>Übung Modul 6: Dateitypen und Fotos vom Smartphone</h1>
 </div>
 <div id="content">
 <div class="sect1">
-<h2 id="_ziele">Ziele</h2>
+<h2 id="_szenario">Szenario</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>Am Geburtstagsfest Ihres Enkels haben Sie mit dem Smartphone viele Fotos gemacht.
+Die schönsten Bilder möchten Sie auf dem Mac sicher aufbewahren, übersichtlich ablegen und eines davon in kleiner Grösse per E-Mail verschicken.
+Zuerst lernen Sie, woran der Mac erkennt, mit welchem Programm eine Datei geöffnet wird.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_vorbereitung">Vorbereitung</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Sie benötigen:</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>Copy/Paste, Drag &amp; Drop verstehen</p>
+<p>Ihr Smartphone mit einigen Fotos und das passende <strong>USB-Kabel</strong> – oder ein <strong>iPhone</strong> mit iCloud-Fotos bzw. AirDrop</p>
 </li>
 <li>
-<p>Mit mehreren Fenstern / Spaces arbeiten</p>
+<p>Die Ordner aus Modul 1 (<code>Claras Ferien 2026</code>) und Modul 3 (<code>Unterlagen-Treuhänder-2026</code>)</p>
 </li>
 </ul>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><strong>Kein Smartphone zur Hand?</strong> Verwenden Sie die Fotos aus dem Ordner <code>Claras Ferien 2026</code> (Modul 1) und überspringen Sie Aufgabe 4.</p>
+</div>
+</td>
+</tr>
+</table>
 </div>
 </div>
 </div>
 <div class="sect1">
 <h2 id="_aufgaben">Aufgaben</h2>
 <div class="sectionbody">
+<div class="sect2">
+<h3 id="_aufgabe_1_dateiendungen_sichtbar_machen">Aufgabe 1: Dateiendungen sichtbar machen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Klicken Sie auf den Schreibtisch oder ein Finder-Fenster, damit oben in der Menüleiste <strong>«Finder»</strong> steht.</p>
+</li>
+<li>
+<p>Öffnen Sie <strong>«Finder»</strong> → <strong>«Einstellungen …»</strong> (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>,</kbd></span>) → Register <strong>«Erweitert»</strong>.</p>
+</li>
+<li>
+<p>Setzen Sie das Häkchen bei <strong>«Alle Dateinamensuffixe einblenden»</strong> und schliessen Sie das Fenster.</p>
+</li>
+<li>
+<p>Öffnen Sie den Ordner <code>Claras Ferien 2026</code> → <code>Strand</code>: Die Dateien heissen jetzt z. B. <code>Strand_Wellen.jpg</code>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Ändern Sie beim Umbenennen <strong>nie die Endung</strong> (z. B. <code>.jpg</code>) – sonst weiss der Mac nicht mehr, mit welchem Programm die Datei geöffnet wird.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_2_dateitypen_erkennen">Aufgabe 2: Dateitypen erkennen</h3>
+<div class="paragraph">
+<p>Suchen Sie in Ihren Übungsordnern je ein Beispiel und notieren Sie, welches Programm sich beim Doppelklick öffnet:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Endung</th>
+<th class="tableblock halign-left valign-top">Beispieldatei</th>
+<th class="tableblock halign-left valign-top">Öffnet sich mit …</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>.jpg</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Strand_Wellen.jpg</code></p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>.docx</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Packliste-Familie.docx</code></p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>.pdf</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Beleg-Strom.pdf</code></p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>.zip</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Unterlagen-Steuern-2025.zip</code></p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+</tbody>
+</table>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Ein Doppelklick auf eine ZIP-Datei öffnet kein Fenster, sondern entpackt sie sofort.
+Löschen Sie den dabei entstandenen Ordner danach wieder.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_3_mit_einem_anderen_programm_öffnen">Aufgabe 3: Mit einem anderen Programm öffnen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Rechtsklick auf <code>Strand_Wellen.jpg</code> → <strong>«Öffnen mit»</strong> → <strong>«Safari»</strong>.</p>
+</li>
+<li>
+<p>Das Foto öffnet sich jetzt im Browser statt in Vorschau. Schliessen Sie das Fenster wieder.</p>
+</li>
+<li>
+<p>Klicken Sie einmal auf <code>Strand_Wellen.jpg</code> und drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>I</kbd></span> (Informationen).</p>
+</li>
+<li>
+<p>Klappen Sie den Bereich <strong>«Öffnen mit»</strong> auf und schauen Sie, welches Programm eingetragen ist. <strong>Ändern Sie nichts</strong> und schliessen Sie das Fenster.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>«Öffnen mit» gilt nur für dieses eine Mal.
+Im Informationsfenster legen Sie mit <strong>«Alle ändern …»</strong> fest, was beim Doppelklick <strong>immer</strong> passiert.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_4_fotos_vom_smartphone_übertragen">Aufgabe 4: Fotos vom Smartphone übertragen</h3>
+<div class="paragraph">
+<p>Erstellen Sie zuerst den Zielordner: Im Finder unter <strong>Bilder</strong> einen Ordner <code>Smartphone</code> und darin <code>2026-11_Geburtstag</code>.
+Wählen Sie dann <strong>eine</strong> der drei Varianten.</p>
+</div>
+<div class="sect3">
+<h4 id="_variante_a_mit_usb_kabel_und_digitale_bilder_iphone_und_android">Variante A: Mit USB-Kabel und «Digitale Bilder» (iPhone und Android)</h4>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Verbinden Sie das Smartphone mit dem USB-Kabel mit dem Mac und <strong>entsperren</strong> Sie das Smartphone.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Zwischenablage verstehen</p>
-<div class="olist arabic">
-<ol class="arabic">
-<li>
-<p>Erklären Sie in eigenen Worten, was unter der Zwischenablage verstehen.</p>
+<p><strong>iPhone:</strong> Tippen Sie auf <strong>«Vertrauen»</strong> und geben Sie Ihren Code ein.</p>
 </li>
 <li>
-<p>Schreiben Sie Tastenkürzel für Copy, Cut, Paste auf.</p>
-</li>
-<li>
-<p>Kopieren Sie Text zwischen zwei Programmen.</p>
-</li>
-</ol>
-</div>
-</li>
-<li>
-<p>Effizientes Arbeiten mit mehreren Fenstern</p>
-<div class="olist arabic">
-<ol class="arabic">
-<li>
-<p>Arbeiten Sie mit Mission Control und wechseln Sie zwischen Fenstern.</p>
-</li>
-<li>
-<p>Nutzen Sie Split View, um zwei Programme gleichzeitig zu verwenden.</p>
-</li>
-</ol>
-</div>
+<p><strong>Android:</strong> Tippen Sie auf die Meldung «USB …» und wählen Sie <strong>«Fotos übertragen»</strong> bzw. <strong>«PTP»</strong>.</p>
 </li>
 </ul>
+</div>
+</li>
+<li>
+<p>Öffnen Sie am Mac das Programm <strong>Digitale Bilder</strong>: <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Leertaste</kbd></span>, <code>Digitale Bilder</code> eintippen, <kbd>Return</kbd>.</p>
+</li>
+<li>
+<p>Klicken Sie links auf Ihr Smartphone.</p>
+</li>
+<li>
+<p>Wählen Sie unten bei <strong>«Importieren nach»</strong> → <strong>«Andere …»</strong> den Ordner <code>2026-11_Geburtstag</code>.</p>
+</li>
+<li>
+<p>Markieren Sie 3–5 Fotos (<kbd>Cmd</kbd> gedrückt halten und klicken) und klicken Sie auf <strong>«Importieren»</strong>.</p>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_variante_b_automatisch_mit_icloud_fotos_iphone">Variante B: Automatisch mit iCloud-Fotos (iPhone)</h4>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Auf dem iPhone: <strong>Einstellungen</strong> → Ihr Name → <strong>«iCloud»</strong> → <strong>«Fotos»</strong> → <strong>«Dieses iPhone synchronisieren»</strong> einschalten.</p>
+</li>
+<li>
+<p>Auf dem Mac: Öffnen Sie die <strong>Fotos</strong>-App → <strong>«Fotos»</strong> → <strong>«Einstellungen …»</strong> → <strong>«iCloud»</strong> → <strong>«iCloud-Fotos»</strong> einschalten.</p>
+</li>
+<li>
+<p>Warten Sie, bis die Fotos erscheinen (WLAN verwenden!).</p>
+</li>
+<li>
+<p>Ziehen Sie 3–5 Fotos aus der Fotos-App in den Finder-Ordner <code>2026-11_Geburtstag</code>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>iCloud-Fotos ist eine <strong>Sicherung</strong>: Alle Fotos werden automatisch in iCloud gespeichert.
+Achten Sie auf den Speicherplatz – kostenlos sind nur 5 GB.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_variante_c_drahtlos_mit_airdrop_iphone">Variante C: Drahtlos mit AirDrop (iPhone)</h4>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Öffnen Sie auf dem iPhone die <strong>Fotos</strong>-App und tippen Sie oben rechts auf <strong>«Auswählen»</strong>.</p>
+</li>
+<li>
+<p>Wählen Sie 3–5 Fotos aus und tippen Sie auf das Teilen-Symbol (Quadrat mit Pfeil nach oben).</p>
+</li>
+<li>
+<p>Tippen Sie auf <strong>«AirDrop»</strong> und wählen Sie Ihren Mac.</p>
+</li>
+<li>
+<p>Die Fotos landen am Mac im Ordner <strong>Downloads</strong>. Verschieben Sie sie in den Ordner <code>2026-11_Geburtstag</code>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><strong>Android-Smartphone ohne Kabel:</strong> Laden Sie die Fotos auf <code>photos.google.com</code> (Google Fotos) im Browser herunter.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><strong>iPhone-Fotos mit der Endung <code>.heic</code>:</strong> Der Mac öffnet sie problemlos.
+Für Empfänger mit Windows-PC wandeln Sie sie in Aufgabe 6 in <code>.jpg</code> um.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_5_fotos_sinnvoll_umbenennen">Aufgabe 5: Fotos sinnvoll umbenennen</h3>
+<div class="paragraph">
+<p>Smartphone-Fotos heissen z. B. <code>IMG_4711.HEIC</code> – daraus wird niemand schlau.</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Öffnen Sie den Ordner <code>2026-11_Geburtstag</code>.</p>
+</li>
+<li>
+<p>Klicken Sie ein Foto an, drücken Sie <kbd>Return</kbd> und benennen Sie es um, z. B. <code>2026-11-28_Geburtstag_Torte.jpg</code>.</p>
+</li>
+<li>
+<p>Achten Sie darauf, dass die Endung <code>.jpg</code> (oder <code>.heic</code>) erhalten bleibt.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Mehrere Fotos auf einmal umbenennen: Fotos markieren → Rechtsklick → <strong>«Umbenennen …»</strong> → <strong>«Format»</strong> wählen, z. B. Name <code>Geburtstag</code> mit fortlaufender Nummer.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_6_foto_für_e_mail_verkleinern">Aufgabe 6: Foto für E-Mail verkleinern</h3>
+<div class="paragraph">
+<p>Fotos vom Smartphone sind oft 3–5 MB gross – zu viel für eine E-Mail.</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Rechtsklick auf das umbenannte Foto → <strong>«Schnellaktionen»</strong> → <strong>«Bild konvertieren»</strong>.</p>
+</li>
+<li>
+<p>Wählen Sie Format <strong>«JPEG»</strong> und Bildgrösse <strong>«Mittel»</strong>. Klicken Sie auf <strong>«In JPEG konvertieren»</strong>.</p>
+</li>
+<li>
+<p>Im selben Ordner erscheint eine verkleinerte Kopie. Benennen Sie sie mit dem Zusatz <code>_klein</code>, z. B. <code>2026-11-28_Geburtstag_Torte_klein.jpg</code>.</p>
+</li>
+<li>
+<p>Vergleichen Sie die Grösse beider Dateien: Im Finder <strong>«Darstellung»</strong> → <strong>«Als Liste»</strong> (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>2</kbd></span>), Spalte <strong>«Grösse»</strong>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Das Original bleibt unverändert erhalten – Sie verkleinern immer nur eine <strong>Kopie</strong>.
+Alternativ in <strong>Vorschau</strong>: <strong>«Werkzeuge»</strong> → <strong>«Grösse anpassen …»</strong> – dort aber vorher eine Kopie anlegen (Rechtsklick → <strong>«Duplizieren»</strong>).</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_reflexion">Reflexion</h2>
+<h2 id="_erfolgskontrolle">Erfolgskontrolle</h2>
 <div class="sectionbody">
-<div class="ulist">
-<ul>
+<div class="paragraph">
+<p>Das haben Sie geschafft, wenn:</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
 <li>
-<p>Wie kann effizientes Multitasking deinen Alltag erleichtern?</p>
+<p><i class="fa fa-square-o"></i> Im Finder die Dateiendungen (<code>.jpg</code>, <code>.pdf</code>, …) sichtbar sind</p>
 </li>
 <li>
-<p>Welche Herausforderungen haben Sie dabei erlebt?</p>
+<p><i class="fa fa-square-o"></i> Sie wissen, welches Programm <code>.jpg</code>, <code>.docx</code>, <code>.pdf</code> und <code>.zip</code> öffnet</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Im Ordner <code>Bilder/Smartphone/2026-11_Geburtstag</code> Ihre Fotos liegen</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Mindestens ein Foto einen sprechenden Namen mit Datum hat</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Eine verkleinerte Kopie (<code>…_klein.jpg</code>) existiert und deutlich kleiner ist als das Original</p>
 </li>
 </ul>
 </div>
@@ -510,7 +832,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-03-29 09:47:01 UTC
+Last updated 2026-11-28 10:55:54 UTC
 </div>
 </div>
 </body>

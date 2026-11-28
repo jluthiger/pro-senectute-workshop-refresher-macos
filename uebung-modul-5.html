@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Asciidoctor 2.0.20">
-<title>Screenshots, PDF &amp; ZIP-Dateien</title>
+<meta name="generator" content="Asciidoctor 2.0.26">
+<title>Übung Modul 5: iCloud Drive optimal einsetzen</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -116,7 +116,6 @@ h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title str
 :not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
 pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
 pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
-pre>code{display:block}
 pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
 em em{font-style:normal}
 strong strong{font-weight:400}
@@ -140,7 +139,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #content::before{content:none}
 #header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
 #header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
-#header>h1:only-child,body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
 #header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
 #header .details span:first-child{margin-left:-.125em}
 #header .details span.email a{color:rgba(0,0,0,.85)}
@@ -162,6 +161,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #toctitle{color:#7a2518;font-size:1.2em}
 @media screen and (min-width:768px){#toctitle{font-size:1.375em}
 body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
 #toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
 #toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
 #toc.toc2>ul{font-size:.9em;margin-bottom:0}
@@ -218,6 +218,7 @@ table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
 .literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
 .literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
 .listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
 .listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
 .listingblock:hover code[data-lang]::before{display:block}
 .listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
@@ -327,7 +328,7 @@ a.image{text-decoration:none;display:inline-block}
 a.image object{pointer-events:none}
 sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
 sup.footnote a,sup.footnoteref a{text-decoration:none}
-sup.footnote a:active,sup.footnoteref a:active{text-decoration:underline}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
 #footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
 #footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
 #footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
@@ -436,22 +437,32 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </head>
 <body class="article">
 <div id="header">
-<h1>Screenshots, PDF &amp; ZIP-Dateien</h1>
+<h1>Übung Modul 5: iCloud Drive optimal einsetzen</h1>
 </div>
 <div id="content">
 <div class="sect1">
-<h2 id="_ziele">Ziele</h2>
+<h2 id="_szenario">Szenario</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>In Modul 3 haben Sie wichtige Unterlagen für Ihren Treuhänder vorbereitet.
+Nun wollen Sie sicherstellen, dass diese Dokumente nicht verloren gehen – auch wenn der Mac einmal ausfällt.
+Sie speichern die Dateien in iCloud Drive, damit sie automatisch gesichert und von überall zugänglich sind.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_vorbereitung">Vorbereitung</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Sie benötigen:</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>Screenshot-Techniken anwenden</p>
+<p>Die ZIP-Datei <code>Unterlagen-Steuern-2025.zip</code> aus Modul 3</p>
 </li>
 <li>
-<p>PDFs bearbeiten und kombinieren</p>
-</li>
-<li>
-<p>ZIP-Dateien erstellen und entpacken</p>
+<p>Einen Apple Account mit eingeschaltetem <strong>iCloud Drive</strong></p>
 </li>
 </ul>
 </div>
@@ -460,70 +471,304 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect1">
 <h2 id="_aufgaben">Aufgaben</h2>
 <div class="sectionbody">
+<div class="sect2">
+<h3 id="_aufgabe_1_icloud_drive_prüfen">Aufgabe 1: iCloud Drive prüfen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Öffnen Sie Apple-Menü (Apfel oben links) → <strong>«Systemeinstellungen»</strong>.</p>
+</li>
+<li>
+<p>Klicken Sie oben links auf Ihren <strong>Namen</strong> → <strong>«iCloud»</strong>.</p>
+</li>
+<li>
+<p>Prüfen Sie, ob <strong>iCloud Drive</strong> eingeschaltet ist. Oben sehen Sie auch, wie viel Speicher belegt ist.</p>
+</li>
+<li>
+<p>Öffnen Sie den Finder: In der Seitenleiste erscheint unter <strong>«iCloud»</strong> der Eintrag <strong>iCloud Drive</strong>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Symbole neben Dateien in iCloud Drive:</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>Screenshots</p>
+<p>Kein Symbol = Datei ist auf dem Mac und in iCloud ✓</p>
+</li>
+<li>
+<p>Wolke mit Pfeil nach unten = Datei liegt nur in iCloud, wird beim Öffnen geladen</p>
+</li>
+<li>
+<p>Kleiner Kreis, der sich füllt = Datei wird gerade hoch- oder heruntergeladen</p>
+</li>
+</ul>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_2_datei_in_icloud_drive_speichern">Aufgabe 2: Datei in iCloud Drive speichern</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Erstellen Sie drei Screenshots (Bildschirm, Auswahl, Fenster).</p>
+<p>Klicken Sie im Finder links auf <strong>iCloud Drive</strong>.</p>
+</li>
+<li>
+<p>Legen Sie einen neuen Ordner an (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></span>) und nennen Sie ihn <code>Treuhänder 2026</code>.</p>
+</li>
+<li>
+<p>Öffnen Sie in einem zweiten Finder-Fenster (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>N</kbd></span>) den Ordner <strong>Dokumente</strong> → <code>Unterlagen-Treuhänder-2026</code>.</p>
+</li>
+<li>
+<p>Ziehen Sie <code>Unterlagen-Steuern-2025.zip</code> mit gedrückter <kbd>Option</kbd>-Taste in den Ordner <code>Treuhänder 2026</code> (so wird die Datei kopiert und nicht verschoben).</p>
+</li>
+<li>
+<p>Warten Sie, bis der Fortschrittskreis neben der Datei verschwunden ist.</p>
 </li>
 </ol>
 </div>
-</li>
-<li>
-<p>PDFs</p>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_3_datei_im_browser_kontrollieren">Aufgabe 3: Datei im Browser kontrollieren</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Erstellen Sie von jedem Screenshot eine PDF-Datei.</p>
+<p>Öffnen Sie im Browser <code><a href="https://www.icloud.com" class="bare">https://www.icloud.com</a></code> und melden Sie sich mit Ihrem Apple Account an.</p>
 </li>
 <li>
-<p>Bearbeiten Sie eine PDF-Datei in Vorschau.</p>
+<p>Klicken Sie auf <strong>Drive</strong> und öffnen Sie den Ordner <strong>Treuhänder 2026</strong>.</p>
 </li>
 <li>
-<p>Kombinieren Sie zwei PDFs.</p>
+<p>Prüfen Sie, ob <code>Unterlagen-Steuern-2025.zip</code> dort sichtbar ist.</p>
 </li>
 </ol>
 </div>
-</li>
-<li>
-<p>ZIP-Dateien</p>
-<div class="olist arabic">
-<ol class="arabic">
-<li>
-<p>Erstellen Sie eine ZIP-Datei aus ihren Screenshots.</p>
-</li>
-<li>
-<p>Kopieren und Entpacken Sie die ZIP-Datei in einem anderen Ordner.</p>
-</li>
-</ol>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Wenn die Datei noch nicht erscheint: Warten Sie eine Minute und laden Sie die Seite neu (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>R</kbd></span>).</p>
 </div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_erfolgskontrolle">Erfolgskontrolle</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Das haben Sie geschafft, wenn:</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> Der Ordner <code>Treuhänder 2026</code> in iCloud Drive existiert</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Die Datei <code>Unterlagen-Steuern-2025.zip</code> darin liegt und fertig hochgeladen ist</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Die Datei im Browser unter icloud.com sichtbar ist</p>
 </li>
 </ul>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_reflexion">Reflexion</h2>
+<h2 id="_zusatzaufgabe_für_zu_hause_dokumente_teilen_und_gemeinsam_bearbeiten">Zusatzaufgabe für zu Hause: Dokumente teilen und gemeinsam bearbeiten</h2>
 <div class="sectionbody">
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Diese Aufgabe ist <strong>freiwillig</strong> und nicht Teil des Kurses.
+Zeitbedarf: ca. 30 Minuten.
+Sie benötigen das Programm <strong>Pages</strong> (kostenlos im App Store).</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="sect2">
+<h3 id="_szenario_2">Szenario</h3>
+<div class="paragraph">
+<p>Sie planen mit Ihrer Tochter einen Familienausflug.
+In Modul 1 haben Sie bereits die Datei <code>Packliste-Familie.docx</code> erhalten.
+Jetzt möchten Sie diese Packliste mit Ihrer Tochter teilen, damit sie ebenfalls Dinge ergänzen kann – und das ganz ohne E-Mail-Anhang.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_kurz_erklärt_teilen_statt_anhang">Kurz erklärt: Teilen statt Anhang</h3>
+<div class="paragraph">
+<p>Mit iCloud verschicken Sie keine Kopie, sondern einen <strong>Link</strong> auf Ihre Datei.
+Alle arbeiten am selben Dokument – in Pages auf dem Mac, iPhone, iPad oder sogar im Browser auf icloud.com, auch von einem Windows-PC aus.</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>Wann sind Screenshots oder PDFs für Sie nützlich?</p>
+<p><strong>«Kann Änderungen vornehmen»</strong> – andere können das Dokument bearbeiten.</p>
 </li>
 <li>
-<p>Wofür könnten Sie ZIP-Dateien verwenden?</p>
+<p><strong>«Nur anzeigen»</strong> – andere sehen das Dokument, können es aber nicht ändern.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_schritt_1_packliste_als_pages_dokument_in_icloud_speichern">Schritt 1: Packliste als Pages-Dokument in iCloud speichern</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Rechtsklick auf <code>Packliste-Familie.docx</code> (im Ordner <code>kurs-dateien-modul1</code> in Downloads) → <strong>«Öffnen mit»</strong> → <strong>«Pages»</strong>.</p>
+</li>
+<li>
+<p>Wählen Sie <strong>«Ablage»</strong> → <strong>«Sichern …»</strong> (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>S</kbd></span>).</p>
+</li>
+<li>
+<p>Name: <code>Packliste-Familie</code>, Ort: <strong>iCloud Drive</strong> → Ordner <strong>Pages</strong> → <strong>«Sichern»</strong>.</p>
+</li>
+<li>
+<p>Schliessen Sie Pages (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>Q</kbd></span>).</p>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_schritt_2_link_zum_gemeinsamen_bearbeiten_erstellen">Schritt 2: Link zum gemeinsamen Bearbeiten erstellen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Öffnen Sie den Finder und klicken Sie links auf <strong>iCloud Drive</strong> → Ordner <strong>Pages</strong>.</p>
+</li>
+<li>
+<p>Klicken Sie einmal auf <code>Packliste-Familie</code>, um die Datei auszuwählen.</p>
+</li>
+<li>
+<p>Klicken Sie oben im Finder-Fenster auf das Symbol <strong>«Teilen»</strong> (Quadrat mit Pfeil nach oben).</p>
+</li>
+<li>
+<p>Klicken Sie im Fenster ganz oben auf das Aufklappmenü (dort steht zuerst <strong>«Kopie senden»</strong>) und wählen Sie <strong>«Einen Link teilen»</strong>.</p>
+</li>
+<li>
+<p>Prüfen Sie bei den Freigabeoptionen, dass alle mit dem Link <strong>Änderungen vornehmen</strong> dürfen.</p>
+</li>
+<li>
+<p>Wählen Sie <strong>«Link kopieren»</strong>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><strong>«Kopie senden»</strong> verschickt nur eine Kopie als Anhang – Änderungen der anderen sehen Sie dann nicht.
+Für das gemeinsame Bearbeiten brauchen Sie <strong>«Einen Link teilen»</strong>.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_schritt_3_link_per_e_mail_versenden_übungsmodus">Schritt 3: Link per E-Mail versenden (Übungsmodus)</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Erstellen Sie in Ihrem E-Mail-Programm eine neue E-Mail <strong>an sich selbst</strong>.</p>
+</li>
+<li>
+<p>Fügen Sie den Link ein (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>V</kbd></span>) und schreiben Sie dazu: <em>«Hier ist die Packliste für unseren Ausflug – bitte ergänze deine Wünsche!»</em></p>
+</li>
+<li>
+<p>Senden Sie die E-Mail.</p>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_schritt_4_im_browser_bearbeiten">Schritt 4: Im Browser bearbeiten</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Öffnen Sie die E-Mail und klicken Sie auf den Link – das Dokument öffnet sich in Pages oder im Browser auf icloud.com.</p>
+</li>
+<li>
+<p>Fügen Sie am Ende einen neuen Punkt hinzu (z. B. <code>Sonnenschutz LSF 50</code>).</p>
+</li>
+<li>
+<p>Die Änderung wird automatisch gespeichert.</p>
+</li>
+<li>
+<p>Öffnen Sie <code>Packliste-Familie</code> danach im Finder (iCloud Drive): Ihr neuer Eintrag ist sichtbar.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Wenn icloud.com fragt, ob Sie sich anmelden möchten: Melden Sie sich mit Ihrem Apple Account an, damit Ihre Änderungen gespeichert werden.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_erfolgskontrolle_zusatzaufgabe">Erfolgskontrolle Zusatzaufgabe</h3>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> <code>Packliste-Familie</code> liegt als Pages-Dokument in iCloud Drive</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Ein Link zur Zusammenarbeit wurde erstellt und per E-Mail versendet</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Das Dokument wurde über den Link bearbeitet</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Die Änderung ist auch im Finder sichtbar</p>
 </li>
 </ul>
 </div>
 </div>
 </div>
 </div>
+</div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-03-29 09:47:01 UTC
+Last updated 2026-11-28 10:55:54 UTC
 </div>
 </div>
 </body>

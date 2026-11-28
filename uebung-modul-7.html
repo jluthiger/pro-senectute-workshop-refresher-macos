@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Asciidoctor 2.0.20">
-<title>iCloud Fotos &amp; andere iCloud-Dienste</title>
+<meta name="generator" content="Asciidoctor 2.0.26">
+<title>Übung Modul 7: KI sicher nutzen</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -116,7 +116,6 @@ h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title str
 :not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
 pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
 pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
-pre>code{display:block}
 pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
 em em{font-style:normal}
 strong strong{font-weight:400}
@@ -140,7 +139,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #content::before{content:none}
 #header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
 #header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
-#header>h1:only-child,body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
 #header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
 #header .details span:first-child{margin-left:-.125em}
 #header .details span.email a{color:rgba(0,0,0,.85)}
@@ -162,6 +161,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #toctitle{color:#7a2518;font-size:1.2em}
 @media screen and (min-width:768px){#toctitle{font-size:1.375em}
 body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
 #toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
 #toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
 #toc.toc2>ul{font-size:.9em;margin-bottom:0}
@@ -218,6 +218,7 @@ table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
 .literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
 .literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
 .listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
 .listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
 .listingblock:hover code[data-lang]::before{display:block}
 .listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
@@ -327,7 +328,7 @@ a.image{text-decoration:none;display:inline-block}
 a.image object{pointer-events:none}
 sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
 sup.footnote a,sup.footnoteref a{text-decoration:none}
-sup.footnote a:active,sup.footnoteref a:active{text-decoration:underline}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
 #footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
 #footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
 #footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
@@ -436,52 +437,265 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </head>
 <body class="article">
 <div id="header">
-<h1>iCloud Fotos &amp; andere iCloud-Dienste</h1>
+<h1>Übung Modul 7: KI sicher nutzen</h1>
 </div>
 <div id="content">
 <div class="sect1">
-<h2 id="_ziele">Ziele</h2>
+<h2 id="_szenario">Szenario</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>Sie planen Ferien im Tessin und möchten bei einem Hotel anfragen, ob ein ruhiges Doppelzimmer frei ist.
+Ein KI-Assistent soll Ihnen beim Formulieren helfen und Ideen für Ausflüge liefern.
+Dabei achten Sie darauf, dass keine persönlichen Daten in die KI gelangen.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_vorbereitung">Vorbereitung</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Sie benötigen:</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>iCloud-Fotos einrichten und verstehen</p>
+<p>Einen Browser (z. B. Safari) mit Internetverbindung</p>
 </li>
 <li>
-<p>Weitere iCloud-Dienste (Mail, Notizen, Kalender) nutzen</p>
+<p>Einen KI-Assistenten, z. B. <strong>ChatGPT</strong> unter <code>chatgpt.com</code></p>
+</li>
+<li>
+<p><strong>TextEdit</strong> oder <strong>Pages</strong></p>
 </li>
 </ul>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><strong>Diese Daten geben Sie nie in eine KI ein:</strong>
+Name, Adresse, Telefonnummer, Geburtsdatum, AHV-Nummer, IBAN, Kreditkartennummer, Passwörter, Gesundheitsdaten – und keine Daten anderer Personen.</p>
+</div>
+</td>
+</tr>
+</table>
 </div>
 </div>
 </div>
 <div class="sect1">
 <h2 id="_aufgaben">Aufgaben</h2>
 <div class="sectionbody">
+<div class="sect2">
+<h3 id="_aufgabe_1_ki_assistent_öffnen">Aufgabe 1: KI-Assistent öffnen</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Aktivieren Sie iCloud-Fotos und beobachte die Synchronisation.</p>
+<p>Öffnen Sie Safari und geben Sie <code>chatgpt.com</code> in die Adresszeile ein.</p>
 </li>
 <li>
-<p>Loggen Sie sich bei <a href="https://www.icloud.com">iCloud</a> ein und erkunden Sie die Web-Apps.</p>
+<p>Unten bzw. in der Mitte sehen Sie ein Eingabefeld – dort schreiben Sie Ihre Fragen und Aufträge.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Sie können ChatGPT ohne Anmeldung ausprobieren.
+Andere KI-Assistenten funktionieren gleich, z. B. Microsoft Copilot (<code>copilot.microsoft.com</code>) oder Google Gemini (<code>gemini.google.com</code>).</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_2_gut_oder_schlecht">Aufgabe 2: Gut oder schlecht?</h3>
+<div class="paragraph">
+<p>Lesen Sie die beiden Aufträge. Welcher ist datenschutzfreundlich?</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>A:</strong> <em>«Schreibe eine Kündigung für meine Hausratversicherung, Police Nr. 4829104, für Hans Muster, Seestrasse 12, 6048 Horw.»</em></p>
 </li>
 <li>
-<p>Erstellen und synchronisieren Sie eine Notiz oder einen Kalendereintrag.</p>
+<p><strong>B:</strong> <em>«Schreibe eine formelle Kündigung für eine Hausratversicherung zum nächstmöglichen Termin. Nutze Platzhalter wie [Name], [Adresse] und [Policennummer].»</em></p>
+</li>
+</ul>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Auftrag <strong>B</strong> ist richtig: Die KI erhält keine echten Daten.
+Das Ergebnis ist genauso gut – die echten Angaben setzen Sie später selbst ein.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_3_hotel_anfrage_mit_platzhaltern_schreiben_lassen">Aufgabe 3: Hotel-Anfrage mit Platzhaltern schreiben lassen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Tippen Sie folgenden Auftrag in das Eingabefeld:</p>
+<div class="paragraph">
+<p><em>«Schreibe eine höfliche E-Mail an ein Hotel im Tessin. Ich möchte wissen, ob vom 14. bis 21. September ein ruhiges Doppelzimmer mit Seesicht frei ist und was es kostet. Nutze Platzhalter wie [Name] und [Telefonnummer].»</em></p>
+</div>
+</li>
+<li>
+<p>Drücken Sie <kbd>Return</kbd> und warten Sie auf die Antwort.</p>
+</li>
+<li>
+<p>Lesen Sie den Text durch. Gefällt er Ihnen nicht, schreiben Sie z. B.: <em>«Bitte kürzer und etwas herzlicher.»</em></p>
 </li>
 </ol>
 </div>
 </div>
-</div>
-<div class="sect1">
-<h2 id="_reflexion">Reflexion</h2>
-<div class="sectionbody">
-<div class="ulist">
-<ul>
+<div class="sect2">
+<h3 id="_aufgabe_4_text_nach_textedit_kopieren_und_platzhalter_ersetzen">Aufgabe 4: Text nach TextEdit kopieren und Platzhalter ersetzen</h3>
+<div class="olist arabic">
+<ol class="arabic">
 <li>
-<p>Welche iCloud-Dienste sind für Sie besonders nützlich?</p>
+<p>Markieren Sie den Text der E-Mail mit der Maus.</p>
 </li>
 <li>
-<p>Welche Fragen haben Sie zur Datensicherheit?</p>
+<p>Kopieren Sie ihn mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>C</kbd></span>.</p>
+</li>
+<li>
+<p>Öffnen Sie TextEdit (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>Leertaste</kbd></span>, <code>TextEdit</code>), erstellen Sie ein neues Dokument und fügen Sie den Text mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>V</kbd></span> ein.</p>
+</li>
+<li>
+<p>Ersetzen Sie die Platzhalter <code>[Name]</code> und <code>[Telefonnummer]</code> durch Ihre echten Angaben.</p>
+</li>
+<li>
+<p>Speichern Sie das Dokument mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>S</kbd></span> als <code>Hotel-Anfrage</code> im Ordner <code>Claras Ferien 2026</code>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Ihre echten Daten stehen jetzt nur in Ihrem Dokument auf dem Mac – nicht in der KI.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_5_ausflugsideen_holen_und_fakten_prüfen">Aufgabe 5: Ausflugsideen holen und Fakten prüfen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Wechseln Sie zurück zur KI und tippen Sie:</p>
+<div class="paragraph">
+<p><em>«Schlage mir drei leichte Ausflüge rund um Lugano vor, gut erreichbar mit öffentlichem Verkehr, ohne lange Wanderungen.»</em></p>
+</div>
+</li>
+<li>
+<p>Wählen Sie einen Vorschlag aus (z. B. eine Bergbahn oder ein Museum).</p>
+</li>
+<li>
+<p>Öffnen Sie einen neuen Browser-Tab (<span class="keyseq"><kbd>Cmd</kbd>+<kbd>T</kbd></span>) und suchen Sie die offizielle Website dieses Ausflugsziels.</p>
+</li>
+<li>
+<p>Vergleichen Sie: Stimmen Öffnungszeiten und Preise mit den Angaben der KI überein?</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock warning">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-warning" title="Warning"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>KI-Assistenten liefern manchmal veraltete oder erfundene Angaben.
+Prüfen Sie Öffnungszeiten, Fahrpläne, Preise und Fristen immer auf der offiziellen Website.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_6_datenschutz_einstellungen_ansehen">Aufgabe 6: Datenschutz-Einstellungen ansehen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Klicken Sie in ChatGPT auf Ihr Profilsymbol → <strong>«Einstellungen»</strong>.</p>
+</li>
+<li>
+<p>Öffnen Sie den Bereich <strong>«Datenkontrollen»</strong>.</p>
+</li>
+<li>
+<p>Schalten Sie <strong>«Das Modell für alle verbessern»</strong> aus (Training mit Ihren Unterhaltungen).</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Die Bezeichnungen ändern sich gelegentlich und sind je nach KI-Dienst etwas anders.
+Suchen Sie nach Begriffen wie «Datenschutz», «Datenkontrolle» oder «Modelltraining».
+Ohne Anmeldung sind diese Einstellungen eventuell nicht sichtbar – fragen Sie in diesem Fall die Kursleitung.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_erfolgskontrolle">Erfolgskontrolle</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Das haben Sie geschafft, wenn:</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> Sie einen KI-Assistenten geöffnet und einen Auftrag eingegeben haben</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Die Hotel-Anfrage mit Platzhaltern erstellt wurde</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> <code>Hotel-Anfrage</code> mit Ihren echten Angaben im Ordner <code>Claras Ferien 2026</code> gespeichert ist</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Sie eine Angabe der KI auf einer offiziellen Website überprüft haben</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Sie wissen, wo die Datenschutz-Einstellungen zu finden sind</p>
 </li>
 </ul>
 </div>
@@ -490,7 +704,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-03-29 09:47:01 UTC
+Last updated 2026-11-28 10:55:54 UTC
 </div>
 </div>
 </body>

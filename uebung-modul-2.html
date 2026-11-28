@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Asciidoctor 2.0.20">
-<title>Einführung in die iCloud</title>
+<meta name="generator" content="Asciidoctor 2.0.26">
+<title>Übung Modul 2: Zwischenablage und Bildschirmfotos</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -116,7 +116,6 @@ h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title str
 :not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
 pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
 pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
-pre>code{display:block}
 pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
 em em{font-style:normal}
 strong strong{font-weight:400}
@@ -140,7 +139,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #content::before{content:none}
 #header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
 #header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
-#header>h1:only-child,body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
 #header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
 #header .details span:first-child{margin-left:-.125em}
 #header .details span.email a{color:rgba(0,0,0,.85)}
@@ -162,6 +161,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #toctitle{color:#7a2518;font-size:1.2em}
 @media screen and (min-width:768px){#toctitle{font-size:1.375em}
 body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
 #toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
 #toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
 #toc.toc2>ul{font-size:.9em;margin-bottom:0}
@@ -218,6 +218,7 @@ table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
 .literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
 .literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
 .listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
 .listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
 .listingblock:hover code[data-lang]::before{display:block}
 .listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
@@ -327,7 +328,7 @@ a.image{text-decoration:none;display:inline-block}
 a.image object{pointer-events:none}
 sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
 sup.footnote a,sup.footnoteref a{text-decoration:none}
-sup.footnote a:active,sup.footnoteref a:active{text-decoration:underline}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
 #footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
 #footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
 #footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
@@ -436,75 +437,255 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </head>
 <body class="article">
 <div id="header">
-<h1>Einführung in die iCloud</h1>
+<h1>Übung Modul 2: Zwischenablage und Bildschirmfotos</h1>
 </div>
 <div id="content">
 <div class="sect1">
-<h2 id="_ziele">Ziele</h2>
+<h2 id="_szenario">Szenario</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>Beim Stöbern im Internet haben Sie ein wunderbares Rezept für einen Zitronenkuchen gefunden.
+Sie möchten den Rezepttext für sich speichern und einem Freund mitschicken.
+Dazu nutzen Sie die Zwischenablage und ein Bildschirmfoto (Screenshot).</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_vorbereitung">Vorbereitung</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Kein Download nötig. Sie brauchen:</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
-<p>Grundprinzip der Cloud verstehen</p>
+<p>Einen Webbrowser (z. B. Safari)</p>
 </li>
 <li>
-<p>Unterschied zwischen lokalem und Cloud-Speicher kennen</p>
-</li>
-<li>
-<p>Überblick über iCloud-Dienste gewinnen</p>
+<p>Das Programm <strong>TextEdit</strong> (auf jedem Mac vorhanden)</p>
 </li>
 </ul>
+</div>
+<div class="paragraph">
+<p>Öffnen Sie diese Rezeptseite im Browser:
+<code><a href="https://www.chefkoch.de" class="bare">https://www.chefkoch.de</a></code> (beliebiges Rezept wählen)</p>
 </div>
 </div>
 </div>
 <div class="sect1">
 <h2 id="_aufgaben">Aufgaben</h2>
 <div class="sectionbody">
-<div class="ulist">
-<ul>
-<li>
-<p>iCloud-Grundlagen</p>
+<div class="sect2">
+<h3 id="_aufgabe_1_rezeptname_kopieren_und_einfügen">Aufgabe 1: Rezeptname kopieren und einfügen</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Erklären Sie, was eine Cloud ist.</p>
+<p>Öffnen Sie <strong>TextEdit</strong>: <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Leertaste</kbd></span> drücken, <code>TextEdit</code> eintippen, <kbd>Return</kbd>.</p>
 </li>
 <li>
-<p>Nennen Sie zwei Vorteile, Dateien in der iCloud zu speichern.</p>
+<p>Klicken Sie auf <strong>«Neues Dokument»</strong>.</p>
 </li>
 <li>
-<p>Listen Sie iCloud-Dienste auf und beschreiben Sie deren Nutzen.</p>
+<p>Wechseln Sie in den Browser und markieren Sie den <strong>Titel des Rezepts</strong>.</p>
+</li>
+<li>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>C</kbd></span> (Kopieren).</p>
+</li>
+<li>
+<p>Wechseln Sie zurück in TextEdit.</p>
+</li>
+<li>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>V</kbd></span> (Einfügen).</p>
 </li>
 </ol>
 </div>
-</li>
-<li>
-<p>iCloud-Einstellungen auf dem eigenen Mac</p>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Zwischen Programmen wechseln: <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Tab</kbd></span> — halten Sie <kbd>Cmd</kbd> gedrückt und drücken Sie <kbd>Tab</kbd>, bis das gewünschte Programm ausgewählt ist.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_2_zutaten_kopieren">Aufgabe 2: Zutaten kopieren</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Öffnen Sie die Systemeinstellungen und navigieren Sie zu "Apple Account" &gt; "iCloud".</p>
+<p>Markieren Sie im Browser die <strong>Zutatenliste</strong> des Rezepts.</p>
 </li>
 <li>
-<p>Aktivieren Sie iCloud Drive und wählen Sie die Apps aus, die iCloud verwenden sollen.</p>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>C</kbd></span>.</p>
+</li>
+<li>
+<p>Wechseln Sie in TextEdit und klicken Sie ans Ende des Textes.</p>
+</li>
+<li>
+<p>Drücken Sie <kbd>Return</kbd> für eine neue Zeile, dann <span class="keyseq"><kbd>Cmd</kbd>+<kbd>V</kbd></span>.</p>
 </li>
 </ol>
 </div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Die Schrift aus der Webseite stört? Mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd></span> fügen Sie nur den reinen Text ein – in der Schrift von TextEdit.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_3_zwischenablageverlauf_nutzen_ab_macos_tahoe">Aufgabe 3: Zwischenablageverlauf nutzen (ab macOS Tahoe)</h3>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Den Zwischenablageverlauf gibt es ab <strong>macOS Tahoe (Version 26)</strong>.
+Ihre Version sehen Sie unter Apple-Menü (Apfel oben links) → <strong>«Über diesen Mac»</strong>.
+Bei älteren Versionen lesen Sie die Aufgabe nur durch.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Kopieren Sie im Browser noch einen weiteren Textabschnitt (z. B. die Zubereitungsschritte).</p>
 </li>
-</ul>
+<li>
+<p>Öffnen Sie Spotlight mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Leertaste</kbd></span>.</p>
+</li>
+<li>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>4</kbd></span> – Sie sehen jetzt die zuletzt kopierten Einträge.</p>
+</li>
+<li>
+<p>Wählen Sie den ersten Eintrag (Rezepttitel) und drücken Sie <kbd>Return</kbd>, um ihn nochmals einzufügen.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Erscheint kein Verlauf? Schalten Sie ihn ein unter <strong>Systemeinstellungen</strong> → <strong>«Spotlight»</strong> → <strong>«Ergebnisse aus Zwischenablage»</strong>.
+Dort legen Sie auch fest, wie lange der Verlauf verfügbar ist (z. B. 8 Stunden), und können ihn mit <strong>«Zwischenablageverlauf löschen»</strong> leeren.</p>
+</div>
+<div class="paragraph">
+<p>Der Verlauf kann auch Passwörter oder andere sensible Angaben enthalten, die Sie kopiert haben – löschen Sie ihn bei Bedarf.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_4_bildschirmfoto_erstellen">Aufgabe 4: Bildschirmfoto erstellen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Wechseln Sie in den Browser mit dem Rezept.</p>
+</li>
+<li>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd></span>. Der Mauszeiger wird zum Fadenkreuz.</p>
+</li>
+<li>
+<p>Ziehen Sie mit der Maus einen Rahmen um das Rezeptbild und den Titel.</p>
+</li>
+<li>
+<p>Lassen Sie die Maustaste los – das Bildschirmfoto liegt jetzt in der Zwischenablage.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Ohne <kbd>Ctrl</kbd> (also <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd></span>) wird das Bildschirmfoto als Datei auf dem <strong>Schreibtisch</strong> gespeichert.
+Mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>5</kbd></span> öffnet sich eine Leiste mit allen Möglichkeiten.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_aufgabe_5_bildschirmfoto_in_textedit_einfügen">Aufgabe 5: Bildschirmfoto in TextEdit einfügen</h3>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Wechseln Sie in TextEdit und klicken Sie ans Ende des Textes.</p>
+</li>
+<li>
+<p>Drücken Sie <span class="keyseq"><kbd>Cmd</kbd>+<kbd>V</kbd></span> – das Bildschirmfoto erscheint im Dokument.</p>
+</li>
+<li>
+<p>Speichern Sie das Dokument mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>S</kbd></span> unter dem Namen <code>Kuchenrezept</code> im Ordner <strong>Dokumente</strong>.</p>
+</li>
+</ol>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-tip" title="Tip"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Erscheint das Bild nicht? Dann ist das Dokument auf «reinen Text» eingestellt.
+Wählen Sie in TextEdit <strong>«Format»</strong> → <strong>«In formatierten Text umwandeln»</strong> und fügen Sie erneut ein.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_reflexion">Reflexion</h2>
+<h2 id="_erfolgskontrolle">Erfolgskontrolle</h2>
 <div class="sectionbody">
-<div class="ulist">
-<ul>
+<div class="paragraph">
+<p>Das haben Sie geschafft, wenn:</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
 <li>
-<p>Welche Bedenken haben Sie bei der Nutzung der iCloud?</p>
+<p><i class="fa fa-square-o"></i> Rezeptname und Zutaten in TextEdit stehen</p>
 </li>
 <li>
-<p>Was möchten Sie mit der iCloud ausprobieren?</p>
+<p><i class="fa fa-square-o"></i> Sie wissen, wie Sie mit <span class="keyseq"><kbd>Cmd</kbd>+<kbd>Tab</kbd></span> zwischen Programmen wechseln</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Ein Bildschirmfoto des Rezepts erstellt wurde</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Das Dokument <code>Kuchenrezept</code> mit dem Bildschirmfoto im Ordner Dokumente gespeichert ist</p>
 </li>
 </ul>
 </div>
@@ -513,7 +694,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-03-29 09:47:01 UTC
+Last updated 2026-11-28 10:55:54 UTC
 </div>
 </div>
 </body>
